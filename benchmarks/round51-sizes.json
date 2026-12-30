@@ -1,0 +1,72 @@
+{
+  "newton": {
+    "faithful": {
+      "html": 295,
+      "bytes": 45834952,
+      "js_bytes": 555458,
+      "initial_js_bytes": 332207
+    },
+    "agent": {
+      "html": 295,
+      "bytes": 15680857,
+      "js_bytes": 9354,
+      "initial_js_bytes": 6313
+    }
+  },
+  "openusd": {
+    "faithful": {
+      "html": 6782,
+      "bytes": 91097744,
+      "js_bytes": 156823,
+      "initial_js_bytes": 123415
+    },
+    "agent": {
+      "html": 6782,
+      "bytes": 90457009,
+      "js_bytes": 8142,
+      "initial_js_bytes": 5166
+    }
+  },
+  "disney": {
+    "faithful": {
+      "html": 3,
+      "bytes": 375190,
+      "js_bytes": 164035,
+      "initial_js_bytes": 164035
+    },
+    "agent": {
+      "html": 3,
+      "bytes": 292361,
+      "js_bytes": 3250,
+      "initial_js_bytes": 3250
+    }
+  },
+  "smithy4s": {
+    "faithful": {
+      "html": 69,
+      "bytes": 2908422,
+      "js_bytes": 5546,
+      "initial_js_bytes": 0
+    },
+    "agent": {
+      "html": 69,
+      "bytes": 1741940,
+      "js_bytes": 6189,
+      "initial_js_bytes": 0
+    }
+  },
+  "materialx": {
+    "faithful": {
+      "html": 351,
+      "bytes": 11351788,
+      "js_bytes": 3047,
+      "initial_js_bytes": 3047
+    },
+    "agent": {
+      "html": 351,
+      "bytes": 11453188,
+      "js_bytes": 4094,
+      "initial_js_bytes": 4094
+    }
+  }
+}
