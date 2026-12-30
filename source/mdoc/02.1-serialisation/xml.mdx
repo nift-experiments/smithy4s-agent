@@ -1,0 +1,52 @@
+---
+sidebar_label: XML
+title: XML serialisation
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+The `smithy4s-xml` module provides [fs2-data](https://fs2-data.gnieh.org/documentation/xml/) encoders/decoders that can read/write generated data-types from/to XML bytes/strings. It is provided at the following coordinates:
+
+<Tabs groupId="build-tool">
+  <TabItem value="sbt" label="sbt">
+
+```scala
+"com.disneystreaming.smithy4s" %% "smithy4s-xml" % "0.19.0"
+```
+
+  </TabItem>
+  <TabItem value="mill" label="mill">
+
+```scala
+"com.disneystreaming.smithy4s::smithy4s-xml:0.19.0"
+```
+
+  </TabItem>
+</Tabs>
+
+The entrypoint for  `smithy4s.xml.Xml`. See below for example usage.
+
+```scala
+import smithy4s.example.hello.Person
+
+import smithy4s.Blob
+import smithy4s.xml.Xml
+
+val personEncoder = Xml.encoders.fromSchema(Person.schema)
+// personEncoder: smithy4s.codecs.package.BlobEncoder[Person] = smithy4s.xml.internals.XmlPayloadEncoderCompilerImpl$$anonfun$fromSchema$2@492f40dd
+val personXML = personEncoder.encode(Person(name = "John Doe")).toUTF8String
+// personXML: String = "<Person><name>John Doe</name></Person>"
+
+val personDecoder = Xml.decoders.fromSchema(Person.schema)
+// personDecoder: smithy4s.codecs.package.BlobDecoder[Person] = smithy4s.xml.Xml$$anon$1$$anon$2@593d4789
+val maybePerson = personDecoder.decode(Blob(personXML))
+// maybePerson: Either[smithy4s.codecs.PayloadError, Person] = Right(
+//   value = Person(name = "John Doe", town = None)
+// )
+```
+
+By default, `smithy4s-xml` abides by the semantics of :
+
+* [official XML-related smithy traits](https://smithy.io/2.0/spec/protocol-traits.html#xml-bindings)
+

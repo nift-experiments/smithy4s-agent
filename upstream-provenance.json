@@ -1,0 +1,10 @@
+{
+  "project": "Smithy4s",
+  "variant": "agent",
+  "upstream_repo": "https://github.com/disneystreaming/smithy4s",
+  "upstream_commit": "fb8f0872ed39c72bbb632c4be1275e8f7ed15c2c",
+  "documentation_version": "series/0.19 docs build (SMITHY4S_VERSION=0.19.0)",
+  "kind": "sbt/mdoc + Docusaurus documentation",
+  "licences": "TOST-1.0 upstream; experiment tooling Apache-2.0",
+  "experiment": "Operation Imagineering (unofficial Nift Labs experiment)"
+}

@@ -1,0 +1,76 @@
+# Smithy4s — agent-optimised Nift migration (Round 2)
+
+**Operation Imagineering · unofficial Nift Labs experiment · Nift v4.24.0**  
+Not affiliated with, authorised by, sponsored by or endorsed by Smithy4s or any related company or foundation.
+
+## Pinned inputs and licences
+
+- Upstream: https://github.com/disneystreaming/smithy4s @ `fb8f0872ed39c72bbb632c4be1275e8f7ed15c2c` (series/0.19 docs build (SMITHY4S_VERSION=0.19.0))
+- Stack: sbt/mdoc + Docusaurus documentation
+- Licences: TOST-1.0 upstream; experiment tooling Apache-2.0
+- See `ATTRIBUTION.md`, `upstream-provenance.json`, `LICENSE` and (for Disney) `CONTENT-NOT-PUBLISHED.md`.
+
+## Architecture (agent-optimised)
+
+Same source/compiled separation and incremental rendering published through one compact docs template with a ~6 KB vanilla sidebar/tabs/search/theme script and no Docusaurus runtime.
+
+Pipeline: **Authored Markdown/MDX directly + retained validated mdoc compiled examples (only when executable blocks change) -> incremental conversion -> Nift incremental publication**
+
+Nift v4.24.0 remains the publication/dependency layer; no Nift core modifications were made. Round 1 commits and historical benchmark/verification results remain in git history and the campaign report.
+
+## Round 2 changes
+
+- Ordinary authored docs and prose-only edits in compiled docs no longer invoke sbt/mdoc: prose edits reuse validated compiled code blocks and publish in ~0.55–0.7 s; no-change ~0.07–0.12 s; template edit ~0.15–0.23 s.
+- Executable mdoc block or Smithy/Scala dependency changes invalidate the compiled cache and are rejected with `mdoc-refresh-required` rather than silently publishing stale examples; selective mdoc refresh remains the external compilation stage.
+- Cold publication without mdoc recompilation is ~5.5 s (down from ~90 s warm / 307 s cold mdoc); prepared-input full publication is ~0.15–0.23 s.
+
+## Verified results
+
+- Site verification: **0 issues**; route parity 69 / 69; content mismatches 0; links/anchors issues 0.
+- Site negative controls: 5/5 detected; clean after restore: True.
+- Round 2 incremental correctness: byte-identical A→B→A restoration, add/delete cleanup, missing-output repair, template round-trip, search/nav consistency and clean-build equivalence verified; stale cache/API/search/nav negative controls detected (see `verification/round2-tests.json` and campaign evidence).
+
+Structured reports: `verification/verify-site.json`, `verification/verify-api.json`, `verification/negative-site.json`, `verification/round2-tests.json`; benchmarks: `benchmarks/results.json`.
+
+## Round 2 measured performance (prepared-input workload definitions in campaign report)
+
+- cold source to site seconds: **5.482 s (n=3; range 5.430–5.507)**
+- prepared input full seconds: **0.148 s (n=3; range 0.145–0.149)**
+- settled no change seconds: **0.112 s (n=10; range 0.108–0.118)**
+- ordinary doc edit seconds: **0.559 s (n=5; range 0.552–0.573)**
+- compiled doc prose edit seconds: **0.691 s (n=5; range 0.668–0.694)**
+- template edit seconds: **0.147 s (n=5; range 0.144–0.154)**
+- add document seconds: **0.568 s (n=3; range 0.558–0.568)**
+- delete document seconds: **0.499 s (n=3; range 0.490–0.504)**
+- compiled example edit invalidation seconds: **0.098 s (n=2; range 0.080–0.116)**
+
+Full sample arrays and rebuilt-page counts are in `benchmarks/results.json`; all numbers are direct wall-clock measurements on the single benchmark host unless explicitly qualified. No-change invocations use Nift's incremental `nift build` (not `--all`) and rebuild exactly zero pages.
+
+## Reproduce
+
+```sh
+# Acquire pinned upstream sources/toolchain as described in investigation/BASELINE.md
+# Round 2 preparation/publish entry points:
+#   Newton:   scripts/prepare2.py / scripts/publish.py
+#   OpenUSD:  scripts/prepare2.py / scripts/publish.py (guide sources + normalized Doxygen API JSON)
+#   Disney:   agent scripts/prepare.py + scripts/publish.py; faithful scripts/publish.mjs (npm install first)
+#   Smithy4s: scripts/prepare2.py / scripts/publish.py (source/raw + validated source/mdoc cache)
+#   MaterialX:scripts/prepare2.py / scripts/publish.py (website source + docs Markdown + normalized Doxygen JSON)
+# Verify against freshly frozen upstream baselines; raw benchmark and correctness evidence is in benchmarks/ and verification/.
+```
+
+Generated contexts/outputs, dependencies and large upstream checkouts are intentionally omitted from this repository. Disney upstream content, policy text, hero image, React source and catalogue data are excluded from public repositories pending permission.
+
+## Known limitations and divergences
+
+- Round 2 targets are engineering objectives, not hard certification requirements; measured values above are reported honestly including any misses (see report for target comparison).
+- Expensive upstream generators remain required for the work they uniquely own: Doxygen for C++ parsing, sbt/mdoc for executable Scala examples when their source changes, Python/Warp introspection provenance for Newton's API model, and notebook execution when code/dependencies change. Sphinx/Eleventy/Next.js runtime publication was removed.
+- Newton notebooks: a cache-empty publication must execute notebooks (measured execution ~268 s on CPU-only host); valid retained outputs or code-unchanged prose edits do not execute notebooks. The retained Python/Warp API model is an authoritative validated extraction rather than a fresh Sphinx autodoc run.
+- Smithy4s compiled example edits require selective mdoc refresh (external sbt/mdoc stage); stale compiled examples are rejected until refreshed.
+- OpenUSD full Doxygen baseline timing predates the final +131 markdown documentation pages (+2%); full-pipeline figure is qualified. Doxygen graph/source auxiliary pages are replaced by structured links.
+- Verification is exhaustive for canonical routes/content/API inventories and sampled for browser/axe accessibility; sampled checks are not full WCAG certification.
+- Detailed per-project limitations are retained in `investigation/KNOWN-DIVERGENCES.md` and the campaign report.
+
+## Licence
+
+Experiment tooling, templates and scripts: Apache-2.0. Upstream content remains under upstream terms/notices; see `ATTRIBUTION.md`.
