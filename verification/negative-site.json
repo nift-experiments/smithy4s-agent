@@ -1,0 +1,91 @@
+{
+  "project": "smithy4s",
+  "variant": "agent",
+  "clean_issues_before": 0,
+  "negative_controls": [
+    {
+      "control": "broken_internal_link",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_link_target"
+      ],
+      "sample": [
+        {
+          "type": "missing_link_target",
+          "page": "smithy4s/docs/overview/intro/index.html",
+          "href": "__definitely_missing_page__.html"
+        }
+      ]
+    },
+    {
+      "control": "broken_anchor",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_anchor"
+      ],
+      "sample": [
+        {
+          "type": "missing_anchor",
+          "page": "smithy4s/docs/overview/intro/index.html",
+          "href": "index.html#__missing_anchor__"
+        }
+      ]
+    },
+    {
+      "control": "missing_page",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_routes"
+      ],
+      "sample": [
+        {
+          "type": "missing_routes",
+          "count": 1,
+          "sample": [
+            "docs/overview/intro/index.html"
+          ]
+        }
+      ]
+    },
+    {
+      "control": "missing_code_example",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "code_mismatch"
+      ],
+      "sample": [
+        {
+          "type": "code_mismatch",
+          "page": "docs/known-issues/index.html",
+          "baseline_count": 1,
+          "candidate_count": 0,
+          "sample": [
+            "@http(method:\"GET\",uri:\"/hello\")@http(method:\"GET\",uri:\"/{name}/greet\")"
+          ]
+        }
+      ]
+    },
+    {
+      "control": "missing_search_entry",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "search_index_missing_entries"
+      ],
+      "sample": [
+        {
+          "type": "search_index_missing_entries",
+          "count": 1,
+          "sample": [
+            "/smithy4s/"
+          ]
+        }
+      ]
+    }
+  ],
+  "clean_after": true
+}

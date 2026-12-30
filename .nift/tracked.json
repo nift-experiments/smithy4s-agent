@@ -1,0 +1,349 @@
+{
+  "tracked": [
+    {
+      "name": "/",
+      "title": "smithy4s",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/overview/intro/",
+      "title": "Intro",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/overview/quickstart/",
+      "title": "Quick Start",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/overview/installation/",
+      "title": "Installation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/overview/cli/",
+      "title": "Installation (CLI)",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/overview/sharing-specs/",
+      "title": "Sharing specifications",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/overview/handlers/",
+      "title": "Decoupled handlers",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/overview/stubs/",
+      "title": "Stubbed implementations",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/the-smithy-idl/smithy-idl/",
+      "title": "The Smithy IDL",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/the-smithy-idl/traits/",
+      "title": "Smithy traits",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/the-smithy-idl/editor-support/",
+      "title": "Editor Support",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/02.1-serialisation/serialisation/",
+      "title": "Serialisation overview",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/02.1-serialisation/document/",
+      "title": "Smithy Document serialisation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/02.1-serialisation/json/",
+      "title": "JSON serialisation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/02.1-serialisation/protobuf/",
+      "title": "Protobuf serialisation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/02.1-serialisation/urlform/",
+      "title": "URL Form serialisation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/02.1-serialisation/xml/",
+      "title": "XML serialisation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/protocols/",
+      "title": "Protocols and Smithy4s",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/definition/",
+      "title": "What is a Protocol?",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/aws/aws/",
+      "title": "AWS",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/aws/localstack/",
+      "title": "Localstack",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/aws/middleware/",
+      "title": "Middlewares",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/simple-rest-json/overview/",
+      "title": "The SimpleRestJson protocol",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/simple-rest-json/server/",
+      "title": "SimpleRestJson server",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/simple-rest-json/client/",
+      "title": "SimpleRestJson client",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/simple-rest-json/openapi/",
+      "title": "Openapi",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/compliance-tests/",
+      "title": "Compliance Tests",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/deriving-cli/",
+      "title": "Deriving CLIs",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/protobuf-grpc/protobuf/",
+      "title": "Protobuf",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/protocols/alloy/",
+      "title": "Alloy ​",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/packed-inputs/",
+      "title": "Packed inputs",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/adts/",
+      "title": "Algebraic data types",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/collections/",
+      "title": "Specialised collection types",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/refinements/",
+      "title": "Type refinements",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/unwrapping/",
+      "title": "New types (and unwrapping)",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/default-rendering/",
+      "title": "Default rendering",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/error-unions/",
+      "title": "Error Unions representation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/wildcard/",
+      "title": "Scala wildcard type arguments",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/typeclass/",
+      "title": "Non-Orphan Typeclass Instances",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/service-product/",
+      "title": "Service Product",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/no-stacktrace/",
+      "title": "Throwable Usage",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/open-enums/",
+      "title": "Open Enumerations",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/nullable-values/",
+      "title": "Nullable Values",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/managing-code-size/",
+      "title": "Managing code size",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/scala-imports/",
+      "title": "Add Scala imports to generated code",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/binary-compatibility/",
+      "title": "Binary compatibility",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/hint-bindings/",
+      "title": "Hint Bindings",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/package-remapping/",
+      "title": "Package Remapping",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/validated-newtypes/",
+      "title": "Validated Newtypes",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/optics/",
+      "title": "Optics - Lenses and Prisms",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/customisation/unpacked-outputs/",
+      "title": "Unpacked outputs",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/unions/",
+      "title": "Unions and sealed traits",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/codegen/default-values/",
+      "title": "Default Values",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/design/design/",
+      "title": "General design principles",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/design/schemas/",
+      "title": "Datatypes and schemas",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/design/services/",
+      "title": "Services and endpoints",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/guides/cats/",
+      "title": "Cats integration",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/guides/dynamic/",
+      "title": "Dynamic module",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/guides/endpoint-middleware/",
+      "title": "Endpoint Specific Middleware",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/guides/extract-request-info/",
+      "title": "Extracting Request Information",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/guides/model-preprocessing/",
+      "title": "Smithy Model preprocessing",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/guides/schema-to-smithy/",
+      "title": "Converting Smithy4s Schemas and Services to Smithy",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/guides/smithy-build-config/",
+      "title": "Smithy Build Configuration",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/guides/smithy4s-transformations/",
+      "title": "Smithy4s Transformations and generalisation",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/guides/testing/",
+      "title": "Testing Smithy4s Applications",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/credits/",
+      "title": "A Special Thanks To",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/known-issues/",
+      "title": "Known Issues",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "docs/learning-resources/",
+      "title": "Learning resources",
+      "template": "templates/template.html"
+    },
+    {
+      "name": "404",
+      "title": "404",
+      "template": "templates/template.html"
+    }
+  ]
+}
