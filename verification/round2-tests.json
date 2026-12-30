@@ -1,0 +1,372 @@
+{
+  "disney-agent": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_catalogue_record": {
+        "deleted_cleanly": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 6
+      }
+    },
+    "baseline_files": 6,
+    "seconds": 0.7
+  },
+  "disney-faithful": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_catalogue_record": {
+        "deleted_cleanly": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 6
+      }
+    },
+    "baseline_files": 6,
+    "seconds": 2.94
+  },
+  "materialx-agent": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_document": {
+        "added": true,
+        "deleted_cleanly": true,
+        "stale_output_detected_by_snapshot": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "search_consistency": {
+        "clean_ok": true,
+        "stale_entry_detected": true
+      },
+      "api_dependency_closure": {
+        "stale_before_pipeline_detected": true,
+        "updated_after_pipeline": true,
+        "restored": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 356
+      }
+    },
+    "baseline_files": 356,
+    "seconds": 9.39
+  },
+  "materialx-faithful": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_document": {
+        "added": true,
+        "deleted_cleanly": true,
+        "stale_output_detected_by_snapshot": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "search_consistency": {
+        "clean_ok": true,
+        "stale_entry_detected": true
+      },
+      "api_dependency_closure": {
+        "stale_before_pipeline_detected": true,
+        "updated_after_pipeline": true,
+        "restored": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 357
+      }
+    },
+    "baseline_files": 357,
+    "seconds": 9.21
+  },
+  "smithy4s-agent": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_document": {
+        "added": true,
+        "deleted_cleanly": true,
+        "stale_output_detected_by_snapshot": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "search_consistency": {
+        "clean_ok": true,
+        "stale_entry_detected": true
+      },
+      "stale_compiled_example_control": {
+        "rejected_without_mdoc_refresh": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 73
+      }
+    },
+    "baseline_files": 73,
+    "seconds": 14.44
+  },
+  "smithy4s-faithful": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_document": {
+        "added": true,
+        "deleted_cleanly": true,
+        "stale_output_detected_by_snapshot": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "search_consistency": {
+        "clean_ok": true,
+        "stale_entry_detected": true
+      },
+      "stale_compiled_example_control": {
+        "rejected_without_mdoc_refresh": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 73
+      }
+    },
+    "baseline_files": 73,
+    "seconds": 14.83
+  },
+  "openusd-agent": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_document": {
+        "added": true,
+        "deleted_cleanly": true,
+        "stale_output_detected_by_snapshot": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "search_consistency": {
+        "clean_ok": true,
+        "stale_entry_detected": true
+      },
+      "nav_consistency": {
+        "clean_ok": true,
+        "bad_link_detected": true
+      },
+      "api_dependency_closure": {
+        "stale_before_pipeline_detected": true,
+        "updated_after_pipeline": true,
+        "restored": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 6790
+      }
+    },
+    "baseline_files": 6790,
+    "seconds": 53.45
+  },
+  "openusd-faithful": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_document": {
+        "added": true,
+        "deleted_cleanly": true,
+        "stale_output_detected_by_snapshot": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "search_consistency": {
+        "clean_ok": true,
+        "stale_entry_detected": true
+      },
+      "api_dependency_closure": {
+        "stale_before_pipeline_detected": true,
+        "updated_after_pipeline": true,
+        "restored": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 6823
+      }
+    },
+    "baseline_files": 6823,
+    "seconds": 53.03
+  },
+  "newton-agent": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_document": {
+        "added": true,
+        "deleted_cleanly": true,
+        "stale_output_detected_by_snapshot": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "search_consistency": {
+        "clean_ok": true,
+        "stale_entry_detected": true
+      },
+      "nav_consistency": {
+        "clean_ok": true,
+        "bad_link_detected": true
+      },
+      "api_model_dependency_closure": {
+        "stale_before_pipeline_detected": true,
+        "updated_after_pipeline": true,
+        "restored": true
+      },
+      "stale_notebook_cache_controls": {
+        "code_edit_rejected": true,
+        "dependency_version_change_rejected": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 303
+      }
+    },
+    "baseline_files": 303,
+    "seconds": 25.34
+  },
+  "newton-faithful": {
+    "tests": {
+      "doc_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "template_edit_roundtrip": {
+        "changed": true,
+        "byte_identical_after_restore": true
+      },
+      "interrupted_output_resume": {
+        "rebuilt_byte_identical": true
+      },
+      "add_delete_document": {
+        "added": true,
+        "deleted_cleanly": true,
+        "stale_output_detected_by_snapshot": true
+      },
+      "repeated_no_change": {
+        "zero_rebuild": true
+      },
+      "search_consistency": {
+        "clean_ok": true,
+        "stale_entry_detected": true
+      },
+      "api_model_dependency_closure": {
+        "stale_before_pipeline_detected": true,
+        "updated_after_pipeline": true,
+        "restored": true
+      },
+      "stale_notebook_cache_controls": {
+        "code_edit_rejected": true,
+        "dependency_version_change_rejected": true
+      },
+      "clean_build_byte_equivalence": {
+        "equal": true,
+        "files": 319
+      }
+    },
+    "baseline_files": 319,
+    "seconds": 29.08
+  }
+}

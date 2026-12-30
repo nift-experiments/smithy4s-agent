@@ -1,0 +1,13 @@
+{
+  "instance_id": 115314493,
+  "label": "nift-imagineering-v424-imagineering5-12302117",
+  "type": "g6-dedicated-4",
+  "region": "us-sea",
+  "created": 1798665464.1237836,
+  "deleted": 1798669595.5903723,
+  "hours": 1.112,
+  "price_hour": 0.108,
+  "compute_cost_usd": 0.12,
+  "volumes": 0,
+  "verified_http_404": true
+}

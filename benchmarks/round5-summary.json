@@ -1,0 +1,36 @@
+{
+  "nift_benchmark_binary": "v4.25.0",
+  "complete_cold": {
+    "disney_agent": {"seconds": 0.041, "boundary": "source retained; generated/public/Nift state cleared; frozen catalogue source"},
+    "materialx_agent": {"seconds": 3.8175, "boundary": "prepared API JSON source retained; Doxygen extraction not re-run"},
+    "openusd_agent": {"seconds": 106.42, "stages": {"doxygen_xml": 42.15, "xml_extract": 43.36, "publish": 20.91}, "boundary": "fresh Doxygen XML C + extraction + guides/API preparation + Nift v4.25; 6,620 compounds"},
+    "newton_agent": {"seconds": 380.72, "stages": {"api_full_j4": 167.64, "notebooks_empty_cache": 369.98, "publish": 10.74}, "boundary": "parallel API regeneration and empty-cache notebook execution; wall = max(API, notebooks) + publish; sequential sum 548.36 s"},
+    "smithy4s_agent": {"seconds": null, "boundary": "full cache-empty sbt/mdoc cold pipeline not freshly measured; publication with validated mdoc cache measured 7.24 s"}
+  },
+  "cached_cold_publication": {
+    "newton_agent": 11.17,
+    "newton_faithful": null,
+    "smithy4s_agent": 7.24,
+    "smithy4s_faithful": null,
+    "materialx_agent": 3.8175,
+    "openusd_agent": null,
+    "disney_agent": 0.041
+  },
+  "openusd_corpus": {
+    "canonical_compounds": 6620,
+    "api_pages_verified": 6620,
+    "members_signatures_verified": 67523,
+    "doc_probes": 21402,
+    "api_links": 127855,
+    "anchors": 10307,
+    "issues_agent": 0,
+    "issues_faithful": 0,
+    "negative_controls": "4/4 both variants",
+    "reconciliation": "Restored the missing coverage by including the extras/imaging docs and example READMEs plus the generated pxr.h in the Doxygen input; page count is restored to 6,620 and total canonical pages to 7,500. The new canonical corpus differs from the frozen baseline in 221 auxiliary directory/README/namespace compound IDs because Doxygen path/input normalization changed; members increase by 1 (67,523 vs 67,522) from generated pxr.h. Both agent and faithful pass API verification against the new canonical XML with 0 issues."
+  },
+  "openusd_faithful_pre_render": {"prepared_median": 1.025, "agent_prepared_median": 1.44, "body_cold": 9.74, "body_one": 0.46, "storage_mb": 73, "template_rebuild": 2.93},
+  "newton_r5": {"full_api_j4": 167.64, "selective_math": 24.53, "selective_cross_module_links": "global registry restored; 1 residual page differs only in link title attribute after first fix", "notebook_refresh_empty": 369.98, "cached_cold": 11.17},
+  "smithy_r5": {"link_hygiene": "independent cross-document/anchor checker passes all docs and rejects broken links/anchors; integrated into selective_mdoc", "cached_cold": 7.24, "full_mdoc_cold": null},
+  "v425_tasks": {"shared_worktree": "A executed; B restored 8 artifacts from shared-local cache in 8 ms; outputs independent; different input key distinct; revert restored original cache hit; 4 concurrent identical requests: 1 executed + 3 cache-hit", "first_unchanged": "all five executed then up-to-date"},
+  "infrastructure": {"linode_id": 115314493, "status": "running-at-report-draft; cleanup pending"}
+}

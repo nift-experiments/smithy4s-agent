@@ -1,0 +1,619 @@
+{
+  "disney-agent": {
+    "first": {
+      "rc": 0,
+      "seconds": 0.094,
+      "result": {
+        "task": "publish",
+        "status": "executed",
+        "cacheable": true,
+        "source": "execution",
+        "action": "execute",
+        "cache_key": "f552f1edfb47d24ff538b12293ca490785173506edae76f30e44e3e77ce82eb0",
+        "exit_code": 0,
+        "duration_ms": 88,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 259379,
+        "bytes_written": 292334,
+        "queue_ms": 0,
+        "hashing_ms": 4,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "first-run"
+          }
+        ],
+        "stdout": "{\"ok\": true, \"prep_seconds\": 0.0013, \"prep_changed\": [], \"nift_output\": [\"\\ud83d\\udce6 1 file rebuilt successfully\", \"time taken: 0.008484 seconds\"], \"rebuilt\": 1, \"seconds\": 0.0139}\n"
+      },
+      "stderr": ""
+    },
+    "unchanged": {
+      "rc": 0,
+      "seconds": 0.0057,
+      "result": {
+        "task": "publish",
+        "status": "up-to-date",
+        "cacheable": true,
+        "source": "incremental-state",
+        "action": "skip",
+        "cache_key": "f552f1edfb47d24ff538b12293ca490785173506edae76f30e44e3e77ce82eb0",
+        "exit_code": 0,
+        "duration_ms": 1,
+        "original_duration_ms": 81,
+        "estimated_saved_ms": 81,
+        "artifacts_restored": 0,
+        "bytes_read": 259379,
+        "bytes_written": 0,
+        "queue_ms": 0,
+        "hashing_ms": 1,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": []
+      },
+      "stderr": ""
+    },
+    "task_config_lines": 1
+  },
+  "smithy4s-agent": {
+    "first": {
+      "rc": 0,
+      "seconds": 0.9461,
+      "result": {
+        "task": "publish",
+        "status": "executed",
+        "cacheable": true,
+        "source": "execution",
+        "action": "execute",
+        "cache_key": "739a48b79449651fc63db4fce8ebd0431204bb3494a7270ee1eb38cd6e8f5cb2",
+        "exit_code": 0,
+        "duration_ms": 940,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 1238205,
+        "bytes_written": 1741877,
+        "queue_ms": 0,
+        "hashing_ms": 39,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 1,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "first-run"
+          }
+        ],
+        "stdout": "{\"ok\": true, \"prep\": {\"changed_docs\": [\"07-credits.md\"], \"extract\": {\"docs\": 67, \"rendered\": 1, \"seconds\": 0.464}, \"assets\": {\"copied\": 0, \"unchanged\": 8, \"seconds\": 0.003}, \"search\": {\"docs\": 70, \"parsed\": 1, \"changed\": true, \"seconds\": 0.017}, \"track\": {\"tracked\": 69}, \"seconds\": 0.743}, \"rebuilt\": 1, \"seconds\": 0.7875}\n"
+      },
+      "stderr": ""
+    },
+    "unchanged": {
+      "rc": 0,
+      "seconds": 0.0188,
+      "result": {
+        "task": "publish",
+        "status": "up-to-date",
+        "cacheable": true,
+        "source": "incremental-state",
+        "action": "skip",
+        "cache_key": "739a48b79449651fc63db4fce8ebd0431204bb3494a7270ee1eb38cd6e8f5cb2",
+        "exit_code": 0,
+        "duration_ms": 14,
+        "original_duration_ms": 886,
+        "estimated_saved_ms": 886,
+        "artifacts_restored": 0,
+        "bytes_read": 1238205,
+        "bytes_written": 0,
+        "queue_ms": 0,
+        "hashing_ms": 8,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": []
+      },
+      "stderr": ""
+    },
+    "task_config_lines": 1
+  },
+  "materialx-agent": {
+    "first": {
+      "rc": 0,
+      "seconds": 3.807,
+      "result": {
+        "task": "publish",
+        "status": "executed",
+        "cacheable": true,
+        "source": "execution",
+        "action": "execute",
+        "cache_key": "49acc8e483cb9b7e1e931a0a526f7085fec730de3400fb77eb4c5425b8879309",
+        "exit_code": 0,
+        "duration_ms": 3801,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 10712379,
+        "bytes_written": 11453125,
+        "queue_ms": 0,
+        "hashing_ms": 133,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 3,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "first-run"
+          }
+        ],
+        "stdout": "{\"ok\": true, \"prep\": {\"guides\": {\"changed\": true, \"pages\": 6, \"seconds\": 0.19, \"deleted\": 0, \"changed_routes\": [\"Contributing\", \"ThirdPartySupport\", \"Specification\", \"index\", \"DeveloperReference\", \"Tools\"]}, \"docs\": {\"changed\": true, \"docs_pages\": 13, \"seconds\": 2.852, \"deleted\": 0, \"changed_routes\": [\"documents/DeveloperGuide/GraphEditor\", \"documents/DeveloperGuide/MainPage\", \"documents/DeveloperGuide/ShaderGeneration\", \"documents/DeveloperGuide/Versioning\", \"documents/DeveloperGuide/Viewer\", \"documents/Specification/MaterialX.GeomExts\", \"documents/Specification/MaterialX.NPRSpec\", \"documents/Specification/MaterialX.PBRSpec\", \"documents/Specification/MaterialX.Proposals\", \"documents/Specification/MaterialX.Specification\", \"documents/Specification/MaterialX.StandardNodes\", \"documents/Specification/MaterialX.Supplement\", \"documents/Specification/index\"]}, \"api\": {\"changed\": true, \"api_pages\": 332, \"compounds\": 324, \"prefix\": \"docs/api\", \"deleted\": 0, \"changed_routes\": [\"docs/api/_camera_8h\", \"docs/api/_cgltf_loader_8h\", \"docs/api/_color_management_system_8h\", \"docs/api/_compound_node_8h\", \"docs/api/_default_color_management_system_8h\", \"docs/api/_definition_8h\", \"docs/api/_document_8h\", \"docs/api/_element_8h\", \"docs/api/_environ_8h\", \"docs/api/_essl_shader_generator_8h\", \"docs/api/_essl_syntax_8h\", \"docs/api/_factory_8h\", \"docs/api/_file_8h\", \"docs/api/_g_l_cocoa_wrappers_8h\", \"docs/api/_g_l_context_8h\", \"docs/api/_g_l_framebuffer_8h\", \"docs/api/_g_l_texture_handler_8h\", \"docs/api/_g_l_util_8h\", \"docs/api/_gen_context_8h\", \"docs/api/_gen_options_8h\", \"docs/api/_gen_user_data_8h\", \"docs/api/_geom_8h\", \"docs/api/_geometry_handler_8h\", \"docs/api/_glsl_material_8h\", \"docs/api/_glsl_program_8h\", \"docs/api/_glsl_renderer_8h\", \"docs/api/_glsl_resource_binding_context_8h\", \"docs/api/_glsl_shader_generator_8h\", \"docs/api/_glsl_syntax_8h\", \"docs/api/_harmonics_8h\", \"docs/api/_hw_shader_generator_8h\", \"docs/api/_image_8h\", \"docs/api/_image_handler_8h\", \"docs/api/_interface_8h\", \"docs/api/_light_handler_8h\", \"docs/api/_look_8h\", \"docs/api/_main_page_8md\", \"docs/api/_material_8h\", \"docs/api/_material_node_8h\", \"docs/api/_material_x_core_2_exception_8h\", \"docs/api/_material_x_core_2_export_8h\", \"docs/api/_material_x_core_2_library_8h\", \"docs/api/_material_x_core_2_types_8h\", \"docs/api/_material_x_core_2_util_8h\", \"docs/api/_material_x_format_2_export_8h\", \"docs/api/_material_x_format_2_util_8h\", \"docs/api/_material_x_gen_glsl_2_export_8h\", \"docs/api/_material_x_gen_mdl_2_export_8h\", \"docs/api/_material_x_gen_osl_2_export_8h\", \"docs/api/_material_x_gen_shader_2_exception_8h\", \"docs/api/_material_x_gen_shader_2_export_8h\", \"docs/api/_material_x_gen_shader_2_library_8h\", \"docs/api/_material_x_gen_shader_2_util_8h\", \"docs/api/_material_x_gen_slang_2_export_8h\", \"docs/api/_material_x_render_2_export_8h\", \"docs/api/_material_x_render_2_texture_baker_8h\", \"docs/api/_material_x_render_2_types_8h\", \"docs/api/_material_x_render_2_util_8h\", \"docs/api/_material_x_render_glsl_2_export_8h\", \"docs/api/_material_x_render_glsl_2_texture_baker_8h\", \"docs/api/_material_x_render_hw_2_export_8h\", \"docs/api/_material_x_render_osl_2_export_8h\", \"docs/api/_mdl_shader_generator_8h\", \"docs/api/_mdl_syntax_8h\", \"docs/api/_mesh_8h\", \"docs/api/_node_8h\", \"docs/api/_ocio_color_management_system_8h\", \"docs/api/_ocio_node_8h\", \"docs/api/_oiio_image_loader_8h\", \"docs/api/_osl_network_shader_generator_8h\", \"docs/api/_osl_network_syntax_8h\", \"docs/api/_osl_renderer_8h\", \"docs/api/_osl_shader_generator_8h\", \"docs/api/_osl_syntax_8h\", \"docs/api/_property_8h\", \"docs/api/_shader_8h\", \"docs/api/_shader_generator_8h\", \"docs/api/_shader_graph_8h\", \"docs/api/_shader_graph_refactor_8h\", \"docs/api/_shader_material_8h\", \"docs/api/_shader_node_8h\", \"docs/api/_shader_node_impl_8h\", \"docs/api/_shader_renderer_8h\", \"docs/api/_shader_stage_8h\", \"docs/api/_shader_translator_8h\", \"docs/api/_simple_window_8h\", \"docs/api/_slang_shader_generator_8h\", \"docs/api/_slang_syntax_8h\", \"docs/api/_source_code_node_8h\", \"docs/api/_state\", \"docs/api/_stb_image_loader_8h\", \"docs/api/_surface_node_glsl_8h\", \"docs/api/_syntax_8h\", \"docs/api/_timer_8h\", \"docs/api/_tiny_obj_loader_8h\", \"docs/api/_traversal_8h\", \"docs/api/_type_desc_8h\", \"docs/api/_unit_8h\", \"docs/api/_unit_system_8h\", \"docs/api/_value_8h\", \"docs/api/_variant_8h\", \"docs/api/_vk_resource_binding_context_8h\", \"docs/api/_vk_shader_generator_8h\", \"docs/api/_vk_syntax_8h\", \"docs/api/_wgsl_resource_binding_context_8h\", \"docs/api/_wgsl_shader_generator_8h\", \"docs/api/_wgsl_syntax_8h\", \"docs/api/_window_cocoa_wrappers_8h\", \"docs/api/_window_wrapper_8h\", \"docs/api/_xml_io_8h\", \"docs/api/class_aggregate_type_syntax\", \"docs/api/class_aggregate_value\", \"docs/api/class_attribute_def\", \"docs/api/class_backdrop\", \"docs/api/class_camera\", \"docs/api/class_cgltf_loader\", \"docs/api/class_collection\", \"docs/api/class_color3\", \"docs/api/class_color3d\", \"docs/api/class_color4\", \"docs/api/class_color_management_system\", \"docs/api/class_comment_element\", \"docs/api/class_compound_node\", \"docs/api/class_default_color_management_system\", \"docs/api/class_distribute_layer_over_mix_refactor\", \"docs/api/class_document\", \"docs/api/class_edge\", \"docs/api/class_element\", \"docs/api/class_element_equivalence_options\", \"docs/api/class_essl_shader_generator\", \"docs/api/class_essl_syntax\", \"docs/api/class_exception\", \"docs/api/class_exception_file_missing\", \"docs/api/class_exception_found_cycle\", \"docs/api/class_exception_orphaned_element\", \"docs/api/class_exception_parse_error\", \"docs/api/class_exception_render_error\", \"docs/api/class_exception_shader_gen_error\", \"docs/api/class_exception_type_error\", \"docs/api/class_factory\", \"docs/api/class_file_path\", \"docs/api/class_file_search_path\", \"docs/api/class_g_l_context\", \"docs/api/class_g_l_framebuffer\", \"docs/api/class_g_l_texture_handler\", \"docs/api/class_gen_context\", \"docs/api/class_gen_mdl_options\", \"docs/api/class_gen_options\", \"docs/api/class_gen_user_data\", \"docs/api/class_generic_element\", \"docs/api/class_geom_element\", \"docs/api/class_geom_info\", \"docs/api/class_geom_path\", \"docs/api/class_geom_prop\", \"docs/api/class_geom_prop_def\", \"docs/api/class_geometry_handler\", \"docs/api/class_geometry_loader\", \"docs/api/class_glsl_material\", \"docs/api/class_glsl_program\", \"docs/api/class_glsl_renderer\", \"docs/api/class_glsl_resource_binding_context\", \"docs/api/class_glsl_shader_generator\", \"docs/api/class_glsl_struct_type_syntax\", \"docs/api/class_glsl_syntax\", \"docs/api/class_graph_element\", \"docs/api/class_graph_iterator\", \"docs/api/class_half\", \"docs/api/class_image\", \"docs/api/class_image_handler\", \"docs/api/class_image_loader\", \"docs/api/class_image_sampling_properties\", \"docs/api/class_implementation\", \"docs/api/class_inheritance_iterator\", \"docs/api/class_input\", \"docs/api/class_interface_element\", \"docs/api/class_light_handler\", \"docs/api/class_linear_unit_converter\", \"docs/api/class_look\", \"docs/api/class_look_group\", \"docs/api/class_material_assign\", \"docs/api/class_material_node\", \"docs/api/class_matrix33\", \"docs/api/class_matrix44\", \"docs/api/class_matrix_base\", \"docs/api/class_matrix_n\", \"docs/api/class_mdl_shader_generator\", \"docs/api/class_mdl_struct_type_syntax\", \"docs/api/class_mdl_syntax\", \"docs/api/class_member\", \"docs/api/class_mesh\", \"docs/api/class_mesh_partition\", \"docs/api/class_mesh_stream\", \"docs/api/class_newline_element\", \"docs/api/class_node\", \"docs/api/class_node_def\", \"docs/api/class_node_elision_refactor\", \"docs/api/class_node_graph\", \"docs/api/class_nop_node\", \"docs/api/class_osl_network_shader_generator\", \"docs/api/class_osl_network_syntax\", \"docs/api/class_osl_renderer\", \"docs/api/class_osl_shader_generator\", \"docs/api/class_osl_syntax\", \"docs/api/class_output\", \"docs/api/class_port_element\", \"docs/api/class_premultiplied_bsdf_add_refactor\", \"docs/api/class_property\", \"docs/api/class_property_assign\", \"docs/api/class_property_set\", \"docs/api/class_property_set_assign\", \"docs/api/class_quaternion\", \"docs/api/class_scalar_type_syntax\", \"docs/api/class_scoped_float_formatting\", \"docs/api/class_scoped_set_variable_name\", \"docs/api/class_scoped_timer\", \"docs/api/class_sh_coeffs\", \"docs/api/class_shader\", \"docs/api/class_shader_generator\", \"docs/api/class_shader_graph\", \"docs/api/class_shader_graph_edge\", \"docs/api/class_shader_graph_edge_iterator\", \"docs/api/class_shader_graph_refactor\", \"docs/api/class_shader_input\", \"docs/api/class_shader_material\", \"docs/api/class_shader_metadata_registry\", \"docs/api/class_shader_node\", \"docs/api/class_shader_node_1_1_classification\", \"docs/api/class_shader_node_impl\", \"docs/api/class_shader_output\", \"docs/api/class_shader_port\", \"docs/api/class_shader_port_flag\", \"docs/api/class_shader_renderer\", \"docs/api/class_shader_stage\", \"docs/api/class_shader_translator\", \"docs/api/class_shadow_state\", \"docs/api/class_simple_window\", \"docs/api/class_slang_shader_generator\", \"docs/api/class_slang_struct_type_syntax\", \"docs/api/class_slang_syntax\", \"docs/api/class_source_code_node\", \"docs/api/class_stb_image_loader\", \"docs/api/class_string_resolver\", \"docs/api/class_string_type_syntax\", \"docs/api/class_struct_member_desc\", \"docs/api/class_struct_type_syntax\", \"docs/api/class_syntax\", \"docs/api/class_target_def\", \"docs/api/class_texture_baker\", \"docs/api/class_texture_baker_1_1_baked_constant\", \"docs/api/class_texture_baker_1_1_baked_image\", \"docs/api/class_texture_baker_glsl\", \"docs/api/class_tiny_obj_loader\", \"docs/api/class_token\", \"docs/api/class_tree_iterator\", \"docs/api/class_type_def\", \"docs/api/class_type_desc\", \"docs/api/class_type_desc_1_1_data_block\", \"docs/api/class_type_syntax\", \"docs/api/class_type_system\", \"docs/api/class_typed_element\", \"docs/api/class_typed_value\", \"docs/api/class_uninit\", \"docs/api/class_unit\", \"docs/api/class_unit_converter\", \"docs/api/class_unit_converter_registry\", \"docs/api/class_unit_def\", \"docs/api/class_unit_system\", \"docs/api/class_unit_type_def\", \"docs/api/class_value\", \"docs/api/class_value_element\", \"docs/api/class_variable_block\", \"docs/api/class_variant\", \"docs/api/class_variant_assign\", \"docs/api/class_variant_set\", \"docs/api/class_vector2\", \"docs/api/class_vector3\", \"docs/api/class_vector3d\", \"docs/api/class_vector4\", \"docs/api/class_vector4d\", \"docs/api/class_vector_base\", \"docs/api/class_vector_n\", \"docs/api/class_vector_n_1_1_hash\", \"docs/api/class_visibility\", \"docs/api/class_vk_resource_binding_context\", \"docs/api/class_vk_shader_generator\", \"docs/api/class_vk_syntax\", \"docs/api/class_wgsl_resource_binding_context\", \"docs/api/class_wgsl_shader_generator\", \"docs/api/class_wgsl_syntax\", \"docs/api/class_window_wrapper\", \"docs/api/class_xml_read_options\", \"docs/api/class_xml_write_options\", \"docs/api/dir_546385a85e5c5093756c0a3e05b32458\", \"docs/api/dir_5fc0aaf08badac7f0cca7cc1f3851aa0\", \"docs/api/dir_6612e9528920fa40ce8c4fd3d8325bdb\", \"docs/api/dir_6f6b26c1725e55c0b8de9298d68e5100\", \"docs/api/dir_8a64f77280f95c02df24ce043d483600\", \"docs/api/dir_8c6d2b7fb0f1009468191a56b06a1387\", \"docs/api/dir_8ca073c3db53ad438a93138c16688008\", \"docs/api/dir_9e836a3bb50e6d927d8c8af99e7120ba\", \"docs/api/dir_a85ace03c6f38bda4812118dfd903108\", \"docs/api/dir_b07960269c0943959e50f8c16247d80a\", \"docs/api/dir_b2f33c71d4aa5e7af42a1ca61ff5af1b\", \"docs/api/dir_bcc0a5304453300bacb4a35e311434c3\", \"docs/api/dir_bd0670de379c0a9ba0559930489aae86\", \"docs/api/dir_c1922a18ac14f440d24df22cb59b0056\", \"docs/api/dir_d9f81756991d8691d4c8d724e8d889b9\", \"docs/api/dir_e53e9032ce144c574db816a15da8a81f\", \"docs/api/index\", \"docs/api/namespace_m_d_l\", \"docs/api/namespace_o_s_l\", \"docs/api/namespace_o_s_l_network\", \"docs/api/namespace_stage\", \"docs/api/namespace_type\", \"docs/api/namespacestd\", \"docs/api/struct_color_space_transform\", \"docs/api/struct_glsl_program_1_1_input\", \"docs/api/struct_image_sampling_key_hasher\", \"docs/api/struct_shader_metadata\", \"docs/api/struct_shader_stage_1_1_scope\", \"docs/api/struct_type_desc_1_1_hasher\", \"docs/api/struct_u_i_properties\", \"docs/api/struct_u_i_property_item\", \"docs/api/struct_unit_transform\", \"docs/api/union_half_1_1_bits\", \"docs/api/annotated\", \"docs/api/classes\", \"docs/api/namespaces\", \"docs/api/files\", \"docs/api/modules\", \"docs/api/pages\", \"docs/api/hierarchy\", \"docs/api/inherits\"], \"seconds\": 0.276}, \"assets\": {\"copied\": 0, \"unchanged\": 16, \"seconds\": 0.022, \"changed\": false}, \"search\": {\"docs\": 351, \"parsed\": 351, \"changed\": true, \"seconds\": 0.124}, \"track\": {\"tracked\": 351, \"changed\": false, \"seconds\": 0.008}, \"mode\": \"agent\"}, \"rebuilt\": 1, \"nift_seconds\": 0.027841, \"seconds\": 3.5247}\n"
+      },
+      "stderr": ""
+    },
+    "unchanged": {
+      "rc": 0,
+      "seconds": 0.0456,
+      "result": {
+        "task": "publish",
+        "status": "up-to-date",
+        "cacheable": true,
+        "source": "incremental-state",
+        "action": "skip",
+        "cache_key": "49acc8e483cb9b7e1e931a0a526f7085fec730de3400fb77eb4c5425b8879309",
+        "exit_code": 0,
+        "duration_ms": 40,
+        "original_duration_ms": 3630,
+        "estimated_saved_ms": 3630,
+        "artifacts_restored": 0,
+        "bytes_read": 10712379,
+        "bytes_written": 0,
+        "queue_ms": 0,
+        "hashing_ms": 21,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": []
+      },
+      "stderr": ""
+    },
+    "task_config_lines": 1
+  },
+  "newton-agent": {
+    "first": {
+      "rc": 0,
+      "seconds": 0.691,
+      "result": {
+        "task": "publish",
+        "status": "executed",
+        "cacheable": true,
+        "source": "execution",
+        "action": "execute",
+        "cache_key": "75003788db0f9283d0fec2771766fe28e8b1ab8f46f405cf7653774e1ba7d31b",
+        "exit_code": 0,
+        "duration_ms": 685,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 1079707,
+        "bytes_written": 15679628,
+        "queue_ms": 0,
+        "hashing_ms": 108,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 2,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "first-run"
+          }
+        ],
+        "stdout": "{\"ok\": true, \"prep\": {\"api\": {\"changed\": false, \"skipped\": true, \"changed_routes\": [], \"seconds\": 0.0019}, \"docs\": {\"changed\": true, \"changed_routes\": [\"index\"], \"ids_changed\": [], \"titles_changed\": false, \"rendered\": 1, \"deleted\": 0, \"images_copied\": 0, \"seconds\": 0.298}, \"notebooks\": {\"changed\": false, \"changed_routes\": [], \"executed\": 0, \"exec_seconds\": 0.0, \"titles_changed\": false, \"seconds\": 0.028}, \"fix_links\": {\"changed\": 0}, \"search\": {\"docs\": 295, \"parsed\": 1, \"changed\": true, \"seconds\": 0.041}, \"track\": {\"tracked\": 295, \"skipped\": true, \"seconds\": 0.0}}, \"rebuilt\": 1, \"seconds\": 0.4722}\n"
+      },
+      "stderr": ""
+    },
+    "unchanged": {
+      "rc": 0,
+      "seconds": 0.021,
+      "result": {
+        "task": "publish",
+        "status": "up-to-date",
+        "cacheable": true,
+        "source": "incremental-state",
+        "action": "skip",
+        "cache_key": "75003788db0f9283d0fec2771766fe28e8b1ab8f46f405cf7653774e1ba7d31b",
+        "exit_code": 0,
+        "duration_ms": 16,
+        "original_duration_ms": 565,
+        "estimated_saved_ms": 565,
+        "artifacts_restored": 0,
+        "bytes_read": 1079707,
+        "bytes_written": 0,
+        "queue_ms": 0,
+        "hashing_ms": 2,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": []
+      },
+      "stderr": ""
+    },
+    "task_config_lines": 1
+  },
+  "openusd-agent": {
+    "first": {
+      "rc": 0,
+      "seconds": 3.507,
+      "result": {
+        "task": "publish",
+        "status": "executed",
+        "cacheable": true,
+        "source": "execution",
+        "action": "execute",
+        "cache_key": "d9703e7890d94004c7fd171ddc9a21b58bb07b83494e9fa902907f4abb3b26dc",
+        "exit_code": 0,
+        "duration_ms": 3494,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 507817,
+        "bytes_written": 92750703,
+        "queue_ms": 0,
+        "hashing_ms": 1615,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 65,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "first-run"
+          }
+        ],
+        "stdout": "{\"ok\": true, \"prep\": {\"guides\": {\"guide_pages\": 154, \"rendered\": 1, \"converted\": 1, \"changed_routes\": [\"intro\"], \"tracked_changed\": false, \"seconds\": 0.455}, \"api\": {\"changed\": 0, \"api_pages\": 6602, \"compounds\": 6594, \"prefix\": \"api\", \"unchanged\": 6594, \"index_written\": 0, \"read\": 0, \"changed_routes\": [], \"structural\": false, \"meta_changed\": false, \"tracked_changed\": false, \"seconds\": 0.409}, \"fix_links\": {\"links\": 6, \"anchors\": 0, \"pages\": 1, \"seconds\": 0.056}, \"search\": {\"docs\": 6756, \"parsed\": 1, \"changed\": true, \"seconds\": 0.138}, \"track\": {\"tracked\": 6756, \"skipped\": true, \"seconds\": 0.0}}, \"rebuilt\": 1, \"seconds\": 1.505}\n"
+      },
+      "stderr": ""
+    },
+    "unchanged": {
+      "rc": 0,
+      "seconds": 0.3503,
+      "result": {
+        "task": "publish",
+        "status": "up-to-date",
+        "cacheable": true,
+        "source": "incremental-state",
+        "action": "skip",
+        "cache_key": "d9703e7890d94004c7fd171ddc9a21b58bb07b83494e9fa902907f4abb3b26dc",
+        "exit_code": 0,
+        "duration_ms": 340,
+        "original_duration_ms": 1614,
+        "estimated_saved_ms": 1614,
+        "artifacts_restored": 0,
+        "bytes_read": 507817,
+        "bytes_written": 0,
+        "queue_ms": 0,
+        "hashing_ms": 60,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": []
+      },
+      "stderr": ""
+    },
+    "task_config_lines": 1
+  },
+  "disney-matrix": {
+    "cache_empty": {
+      "rc": 0,
+      "seconds": 0.1261,
+      "result": {
+        "task": "publish",
+        "status": "executed",
+        "cacheable": true,
+        "source": "execution",
+        "action": "execute",
+        "cache_key": "f552f1edfb47d24ff538b12293ca490785173506edae76f30e44e3e77ce82eb0",
+        "exit_code": 0,
+        "duration_ms": 121,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 259379,
+        "bytes_written": 292334,
+        "queue_ms": 0,
+        "hashing_ms": 4,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "first-run"
+          }
+        ],
+        "stdout": "{\"ok\": true, \"prep_seconds\": 0.0013, \"prep_changed\": [], \"nift_output\": [\"\\ud83d\\udce6 3 files rebuilt successfully\", \"time taken: 0.039005 seconds\"], \"rebuilt\": 3, \"seconds\": 0.0451}\n"
+      },
+      "stderr": ""
+    },
+    "unchanged": {
+      "rc": 0,
+      "seconds": 0.0064,
+      "result": {
+        "task": "publish",
+        "status": "up-to-date",
+        "cacheable": true,
+        "source": "incremental-state",
+        "action": "skip",
+        "cache_key": "f552f1edfb47d24ff538b12293ca490785173506edae76f30e44e3e77ce82eb0",
+        "exit_code": 0,
+        "duration_ms": 1,
+        "original_duration_ms": 114,
+        "estimated_saved_ms": 114,
+        "artifacts_restored": 0,
+        "bytes_read": 259379,
+        "bytes_written": 0,
+        "queue_ms": 0,
+        "hashing_ms": 1,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": []
+      },
+      "stderr": ""
+    },
+    "deleted_artifact": {
+      "rc": 0,
+      "seconds": 0.0092,
+      "result": {
+        "task": "publish",
+        "status": "cache-hit",
+        "cacheable": true,
+        "source": "project-cache",
+        "action": "restore",
+        "cache_key": "f552f1edfb47d24ff538b12293ca490785173506edae76f30e44e3e77ce82eb0",
+        "exit_code": 0,
+        "duration_ms": 4,
+        "original_duration_ms": 114,
+        "estimated_saved_ms": 114,
+        "artifacts_restored": 8,
+        "bytes_read": 551713,
+        "bytes_written": 292334,
+        "queue_ms": 0,
+        "hashing_ms": 1,
+        "cache_lookup_ms": 3,
+        "restore_ms": 2,
+        "publish_ms": 0,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "output-missing",
+            "path": "public/index.html"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    "artifact_restored": true,
+    "dependency_change": {
+      "rc": 0,
+      "seconds": 0.0996,
+      "result": {
+        "task": "publish",
+        "status": "executed",
+        "cacheable": true,
+        "source": "execution",
+        "action": "execute",
+        "cache_key": "a011669234f12ecd26f9e63737d1f7cfb7bc1ccf0679589be35c4798088c1439",
+        "exit_code": 0,
+        "duration_ms": 94,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 259404,
+        "bytes_written": 292359,
+        "queue_ms": 0,
+        "hashing_ms": 3,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "input-changed",
+            "path": "content/policies.html"
+          }
+        ],
+        "stdout": "{\"ok\": true, \"prep_seconds\": 0.0013, \"prep_changed\": [], \"nift_output\": [\"\\ud83d\\udce6 1 file rebuilt successfully\", \"time taken: 0.006302 seconds\"], \"rebuilt\": 1, \"seconds\": 0.0117}\n"
+      },
+      "stderr": ""
+    },
+    "reverted_cache_hit": {
+      "rc": 0,
+      "seconds": 0.0097,
+      "result": {
+        "task": "publish",
+        "status": "cache-hit",
+        "cacheable": true,
+        "source": "project-cache",
+        "action": "restore",
+        "cache_key": "f552f1edfb47d24ff538b12293ca490785173506edae76f30e44e3e77ce82eb0",
+        "exit_code": 0,
+        "duration_ms": 5,
+        "original_duration_ms": 114,
+        "estimated_saved_ms": 114,
+        "artifacts_restored": 8,
+        "bytes_read": 551713,
+        "bytes_written": 292334,
+        "queue_ms": 0,
+        "hashing_ms": 1,
+        "cache_lookup_ms": 3,
+        "restore_ms": 2,
+        "publish_ms": 0,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "input-changed",
+            "path": "content/policies.html"
+          }
+        ]
+      },
+      "stderr": ""
+    },
+    "shared_worktree": {
+      "rc": 0,
+      "seconds": 0.0997,
+      "result": {
+        "task": "publish",
+        "status": "executed",
+        "cacheable": true,
+        "source": "execution",
+        "action": "execute",
+        "cache_key": "f552f1edfb47d24ff538b12293ca490785173506edae76f30e44e3e77ce82eb0",
+        "exit_code": 0,
+        "duration_ms": 94,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 259379,
+        "bytes_written": 292334,
+        "queue_ms": 0,
+        "hashing_ms": 10,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "first-run"
+          }
+        ],
+        "stdout": "{\"ok\": true, \"prep_seconds\": 0.0014, \"prep_changed\": [], \"nift_output\": [\"\\ud83d\\udce6 1 file rebuilt successfully\", \"time taken: 0.007034 seconds\"], \"rebuilt\": 1, \"seconds\": 0.0128}\n"
+      },
+      "stderr": ""
+    },
+    "failed_first": {
+      "rc": 7,
+      "seconds": 0.0082,
+      "result": {
+        "task": "fail",
+        "status": "failed",
+        "cacheable": true,
+        "cache_key": "f00d10877b9139b81497deb578bcd3f057b213b3a72f20c31e1293d3567ef025",
+        "exit_code": 7,
+        "duration_ms": 3,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 7628,
+        "bytes_written": 0,
+        "queue_ms": 0,
+        "hashing_ms": 0,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "first-run"
+          }
+        ],
+        "error": "task exited with status 7"
+      },
+      "stderr": ""
+    },
+    "failed_second": {
+      "rc": 7,
+      "seconds": 0.0078,
+      "result": {
+        "task": "fail",
+        "status": "failed",
+        "cacheable": true,
+        "cache_key": "f00d10877b9139b81497deb578bcd3f057b213b3a72f20c31e1293d3567ef025",
+        "exit_code": 7,
+        "duration_ms": 3,
+        "original_duration_ms": 0,
+        "estimated_saved_ms": 0,
+        "artifacts_restored": 0,
+        "bytes_read": 7628,
+        "bytes_written": 0,
+        "queue_ms": 0,
+        "hashing_ms": 0,
+        "cache_lookup_ms": 0,
+        "restore_ms": 0,
+        "publish_ms": 0,
+        "dependencies": [],
+        "reasons": [
+          {
+            "type": "first-run"
+          }
+        ],
+        "error": "task exited with status 7"
+      },
+      "stderr": ""
+    },
+    "concurrent": {
+      "wall": 0.1218,
+      "rcs": [
+        0,
+        0
+      ],
+      "results": [
+        {
+          "task": "publish",
+          "status": "executed",
+          "cacheable": true,
+          "source": "execution",
+          "action": "execute",
+          "cache_key": "f552f1edfb47d24ff538b12293ca490785173506edae76f30e44e3e77ce82eb0",
+          "exit_code": 0,
+          "duration_ms": 110,
+          "original_duration_ms": 0,
+          "estimated_saved_ms": 0,
+          "artifacts_restored": 0,
+          "bytes_read": 259379,
+          "bytes_written": 292334,
+          "queue_ms": 0,
+          "hashing_ms": 4,
+          "cache_lookup_ms": 0,
+          "restore_ms": 0,
+          "publish_ms": 0,
+          "dependencies": [],
+          "reasons": [
+            {
+              "type": "first-run"
+            }
+          ],
+          "stdout": "{\"ok\": true, \"prep_seconds\": 0.0013, \"prep_changed\": [], \"nift_output\": [\"\\ud83d\\udce6 3 files rebuilt successfully\", \"time taken: 0.024234 seconds\"], \"rebuilt\": 3, \"seconds\": 0.0301}\n"
+        },
+        {
+          "task": "publish",
+          "status": "cache-hit",
+          "cacheable": true,
+          "source": "project-cache",
+          "action": "restore",
+          "cache_key": "f552f1edfb47d24ff538b12293ca490785173506edae76f30e44e3e77ce82eb0",
+          "exit_code": 0,
+          "duration_ms": 116,
+          "original_duration_ms": 103,
+          "estimated_saved_ms": 103,
+          "artifacts_restored": 8,
+          "bytes_read": 551713,
+          "bytes_written": 292334,
+          "queue_ms": 0,
+          "hashing_ms": 1,
+          "cache_lookup_ms": 115,
+          "restore_ms": 3,
+          "publish_ms": 0,
+          "dependencies": [],
+          "reasons": [
+            {
+              "type": "first-run"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "campaign": "Operation Imagineering Round 3: Industrialised Engineering",
+  "nift_version": "4.24.0",
+  "nift_sha256": "43f8c7767b05923360f1ea9abf7c6754eb75179188ad608fa379af79aa637b92",
+  "date": "2026-12-30",
+  "v425": {
+    "status": "blocked-unpublished-candidate",
+    "candidate_binary_sha256": "505eecf1697c871bc2f7dfc207fabbcd9c76e5c7b283a263102895baaf0f4ba9",
+    "published": false,
+    "github_release": false,
+    "note": "Release candidate exists locally with certification metadata, but release-manifest.json has published=false, no GitHub tag/release exists, and release gate requires release-manager authorization/freeze/Homebrew etc. Headline results remain certified v4.24.0."
+  },
+  "targets_note": "Round 3 aspirational agent-variant targets. Misses are reported; retained Round 2 measurements are marked as retained where the pipeline was not changed.",
+  "projects": {
+    "disney-agent": {
+      "label": "Disney OSPO",
+      "variant": "agent",
+      "pages": 3,
+      "upstream": {"label": "Next.js upstream cold", "seconds": 22.97, "kind": "upstream cold"},
+      "targets": {"prepared": 0.06, "noop": 0.04, "edit": 0.05},
+      "current": {"prepared": 0.07, "noop": 0.06, "edit": 0.056},
+      "sources": {"prepared": "retained Round 2 final measurement; pipeline unchanged", "noop": "Round 3 measured 2026-12-30 (0.06 s total)", "edit": "retained Round 2 final measurement; pipeline unchanged"},
+      "changes": ["Explicit metadata-add artefact-update assertion added to the Round 3 correctness suite; Round 2 dependency-aware Python preparation retained (no Node in hot path)."],
+      "verification": {"site_issues": 0, "routes": 3, "api": "n/a", "negative_controls": "4/4 agent site controls"}
+    },
+    "disney-faithful": {
+      "label": "Disney OSPO",
+      "variant": "faithful",
+      "pages": 3,
+      "upstream": {"label": "Next.js upstream cold", "seconds": 22.97, "kind": "upstream cold"},
+      "targets": null,
+      "current": {"prepared": 0.075, "noop": 0.09, "edit": 0.187},
+      "sources": {"prepared": "retained Round 2 final measurement", "noop": "Round 3 measured 2026-12-30 (0.09 s total)", "edit": "retained Round 2 final measurement"},
+      "changes": ["Round 2 React/SSR retained; Round 3 verified metadata changes explicitly update artefacts."],
+      "verification": {"site_issues": 0, "routes": 3, "api": "n/a", "negative_controls": "3/3 faithful site controls"}
+    },
+    "newton-agent": {
+      "label": "Newton Physics",
+      "variant": "agent",
+      "pages": 295,
+      "upstream": {"label": "Sphinx cold (includes notebook execution)", "seconds": 405.97, "kind": "upstream cold"},
+      "targets": {"prepared": 0.25, "noop": 0.10, "edit": 0.25},
+      "current": {"prepared": 0.32, "noop": 0.13, "edit": 0.48},
+      "sources": {"prepared": "retained Round 2 final measurement", "noop": "Round 3 measured 2026-12-30 (0.13 s total; internal 0.081 s)", "edit": "Round 3 measured 2026-12-30 guide edit (0.48 s total)"},
+      "changes": ["Cached route-title catalogue and incremental label parsing; skipped route reconciliation and tracked-list rewrites when titles/routes are unchanged; pickle search cache; track stage now skips content-only edits.", "Notebook execution remains genuine required computation when cache is empty (268 s for two tutorials); cached outputs remain dependency-tracked."],
+      "verification": {"site_issues": 0, "routes": 295, "api": "243 API pages / 3,122 symbols / 0 signature mismatches", "negative_controls": "site 4/4 agent, API 3/3"}
+    },
+    "newton-faithful": {
+      "label": "Newton Physics",
+      "variant": "faithful",
+      "pages": 295,
+      "upstream": {"label": "Sphinx cold (includes notebook execution)", "seconds": 405.97, "kind": "upstream cold"},
+      "targets": null,
+      "current": {"prepared": 0.32, "noop": 0.13, "edit": 0.48},
+      "sources": {"prepared": "retained Round 2 final measurement", "noop": "Round 3 measured; shared preparation", "edit": "Round 3 measured; shared preparation"},
+      "changes": ["Same dependency-aware preparation optimisations as agent; PyData shell retained."],
+      "verification": {"site_issues": 0, "routes": 295, "api": "243 API pages / 3,122 symbols / 0 signature mismatches", "negative_controls": "site 3/3 faithful, API 3/3"}
+    },
+    "materialx-agent": {
+      "label": "MaterialX",
+      "variant": "agent",
+      "pages": 351,
+      "upstream": {"label": "Upstream website + Doxygen + specs pipeline", "seconds": 17.30, "kind": "upstream cold"},
+      "targets": {"prepared": 0.30, "noop": 0.06, "edit": 0.15},
+      "current": {"prepared": 0.40, "noop": 0.10, "edit": 0.297},
+      "sources": {"prepared": "retained Round 2 final measurement", "noop": "Round 3 measured 2026-12-30 (0.10 s total; internal 0.047 s)", "edit": "retained Round 2 final measurement (guide edit); API edit 0.288 s"},
+      "changes": ["Dependency-aware guide/docs/API/assets/search stages retained; Round 3 verified the API source bundle is regenerated/present and rechecked current no-op timings. Further pre-render/API-body work not completed in this pass."],
+      "verification": {"site_issues": 0, "routes": 6, "api": "324 compounds / 3,322 members and signatures / 2,029 doc probes", "negative_controls": "site 5/5, API 4/4"}
+    },
+    "materialx-faithful": {
+      "label": "MaterialX",
+      "variant": "faithful",
+      "pages": 351,
+      "upstream": {"label": "Upstream website + Doxygen + specs pipeline", "seconds": 17.30, "kind": "upstream cold"},
+      "targets": null,
+      "current": {"prepared": 0.40, "noop": 0.10, "edit": 0.297},
+      "sources": {"prepared": "retained Round 2 final measurement", "noop": "Round 3 measured; shared preparation", "edit": "retained Round 2 final measurement"},
+      "changes": ["Shared dependency-aware preparation; Eleventy/DoxygenAwesome shell retained."],
+      "verification": {"site_issues": 0, "routes": 6, "api": "324 compounds / 3,322 members and signatures / 2,029 doc probes", "negative_controls": "site 5/5, API 4/4"}
+    },
+    "smithy4s-agent": {
+      "label": "Smithy4s",
+      "variant": "agent",
+      "pages": 69,
+      "upstream": {"label": "Docusaurus publication (after mdoc validation)", "seconds": 12.5, "kind": "upstream publication"},
+      "targets": {"prepared": 0.10, "noop": 0.075, "edit": 0.25},
+      "current": {"prepared": 0.15, "noop": 0.11, "edit": 0.56},
+      "sources": {"prepared": "retained Round 2 final measurement (range 0.15-0.23 s)", "noop": "retained Round 2 final measurement", "edit": "retained Round 2 final measurement; executable edit rejected with mdoc-refresh-required"},
+      "changes": ["Round 2 validated compiled-mdoc cache retained. Selective mdoc adapter was designed but not completed/benchmarked in this pass; executable Scala example edits still require sbt/mdoc. This is reported as an explicit Round 3 miss."],
+      "verification": {"site_issues": 0, "routes": 69, "api": "n/a", "negative_controls": "site 5/5"}
+    },
+    "smithy4s-faithful": {
+      "label": "Smithy4s",
+      "variant": "faithful",
+      "pages": 69,
+      "upstream": {"label": "Docusaurus publication (after mdoc validation)", "seconds": 12.5, "kind": "upstream publication"},
+      "targets": null,
+      "current": {"prepared": 0.15, "noop": 0.11, "edit": 0.56},
+      "sources": {"prepared": "retained Round 2 final measurement", "noop": "retained Round 2 final measurement", "edit": "retained Round 2 final measurement"},
+      "changes": ["Validated compiled-mdoc cache retained; Docusaurus shell retained."],
+      "verification": {"site_issues": 0, "routes": 69, "api": "n/a", "negative_controls": "site 5/5"}
+    },
+    "openusd-agent": {
+      "label": "OpenUSD",
+      "variant": "agent",
+      "pages": 6782,
+      "upstream": {"label": "Upstream Sphinx + Doxygen full pipeline", "seconds": 334.82, "kind": "upstream cold"},
+      "targets": {"prepared": 3.0, "noop": 0.20, "edit": 0.50, "api_edit": 0.75, "xml_extract": 0.20, "add_delete": 0.30},
+      "current": {"prepared": 2.53, "noop": 0.35, "edit": 0.95, "api_edit": 0.79, "xml_extract": 0.35, "add_delete": 0.42, "closure_edit": 1.80},
+      "sources": {"prepared": "Round 3 measured 2026-12-30 (publish total 2.53 s; Nift clean render 2.33 s; 6,782 pages rebuilt)", "noop": "Round 3 measured 2026-12-30 (0.35 s total)", "edit": "Round 3 measured 2026-12-30 guide edit (0.95 s total)", "api_edit": "Round 3 measured 2026-12-30 API doc edit (0.79 s total)", "xml_extract": "Round 3 measured 2026-12-30 incremental XML doc edit (0.35 s total)", "add_delete": "retained Round 2 final measurement", "closure_edit": "Round 3 measured 2026-12-30 structural XML edit: 2 XMLs reparsed, 2 compounds written"},
+      "changes": ["Hybrid pre-rendered API body/content-file pipeline: Python pre-renders the API compound main HTML into one small per-page JSON; Nift renders a thin shell and publishes all 6,782 pages in 2.33 s clean (down from 7.4 s Nift full build / 8.05 s Round 2 prepared total).", "Extractor split caches: compact state, maps, refs; content hashing detects same-size/mtime-preserved edits via ctime; maps/refs separate so doc-only edits avoid loading dependency data; reverse-reference dependency closure reparses referring XMLs on structural changes.", "API builder pickle cache, metadata-only index rebuild, structural/meta change flags, no subprocess, search/index write skipping on doc-only edits; pre-rendered page bodies preserve all IDs/signatures/docs/links/anchors."],
+      "verification": {"site_issues": 0, "routes": 154, "api": "6,620/6,620 pages, 67,522 members/signatures, 21,402 docs probes, 127,855 links, 10,307 anchors, 0 issues", "negative_controls": "site 4/4 agent, API 4/4 agent"}
+    },
+    "openusd-faithful": {
+      "label": "OpenUSD",
+      "variant": "faithful",
+      "pages": 6782,
+      "upstream": {"label": "Upstream Sphinx + Doxygen full pipeline", "seconds": 334.82, "kind": "upstream cold"},
+      "targets": null,
+      "current": {"prepared": 8.05, "noop": 0.43, "edit": 0.84, "api_edit": 1.50, "xml_extract": 0.35},
+      "sources": {"prepared": "retained Round 2 final measurement", "noop": "retained Round 2 final measurement", "edit": "retained Round 2 final measurement", "api_edit": "retained Round 2 final measurement", "xml_extract": "Round 3 measured shared extractor (0.35 s doc edit)"},
+      "changes": ["Shared incremental extractor improvements; DoxygenAwesome/RTD shell retained. Hybrid API pre-render was applied to agent only in this pass."],
+      "verification": {"site_issues": 0, "routes": 154, "api": "6,620/6,620 pages, 67,522 members/signatures, 21,402 docs probes, 127,855 links, 10,307 anchors, 0 issues", "negative_controls": "site 4/4 faithful, API 4/4 faithful"}
+    }
+  },
+  "verification_matrix": [
+    {"project": "Newton", "routes": "295/295", "api": "243 pages, 3,122 symbols", "signatures": "0 mismatches", "site_issues": 0, "api_issues": 0},
+    {"project": "OpenUSD", "routes": "154/154", "api": "6,620 pages, 67,522 members/signatures", "signatures": "0 mismatches", "site_issues": 0, "api_issues": 0},
+    {"project": "MaterialX", "routes": "6/6", "api": "324 compounds, 3,322 members/signatures", "signatures": "0 mismatches", "site_issues": 0, "api_issues": 0},
+    {"project": "Smithy4s", "routes": "69/69", "api": "n/a", "signatures": "n/a", "site_issues": 0, "api_issues": 0},
+    {"project": "Disney OSPO", "routes": "3/3", "api": "n/a", "signatures": "n/a", "site_issues": 0, "api_issues": 0}
+  ],
+  "round3_checks": [
+    {"check": "OpenUSD API verification after hybrid pre-render", "result": "0 issues (6,620 pages, 67,522 members/signatures, 21,402 docs probes, 127,855 links, 10,307 anchors); negative controls 4/4"},
+    {"check": "OpenUSD guide site verification + negative controls", "result": "0 issues across 154 routes, 0 content mismatches, 0 link/asset issues; 4/4 controls detected"},
+    {"check": "OpenUSD extractor same-size + preserved-mtime XML edit", "result": "detected via ctime; 1 XML reparsed, 1 compound rewritten"},
+    {"check": "OpenUSD extractor reverse-reference closure", "result": "structural member-id edit reparsed 2 XML files and rewrote 2 compounds"},
+    {"check": "OpenUSD extractor no-change fast path", "result": "0.134 s internal / 0.20 s total with compact state; maps/refs not loaded"},
+    {"check": "Round 2 incremental correctness suite", "result": "10/10 variants retained passing (A→B→A byte identity, add/delete cleanup, template/metadata round-trip, repair, search/nav consistency, stale controls)"},
+    {"check": "Disney metadata-add artefact assertion", "result": "explicit rebuild/artefact update check retained in Round 3 suite"},
+    {"check": "v4.25 task runner", "result": "blocked: candidate is unpublished, no GitHub tag/release; no headline results and no core changes"}
+  ],
+  "limitations": [
+    "OpenUSD agent prepared target met (2.53 s < 3 s); no-op, guide edit, API edit, incremental XML and add/delete targets remain misses (0.35/0.95/0.79/0.35/0.42 s). The XML closure structural test costs 1.80 s.",
+    "Newton, MaterialX and Smithy4s targets remain misses; Newton no-op is 0.13 s, guide edit 0.48 s, prepared retained 0.32 s; MaterialX no-op 0.10 s, prepared 0.40 s, guide edit 0.297 s; Smithy4s prepared 0.15-0.23 s, no-op 0.11 s, edit 0.56 s.",
+    "Disney agent no-op/prepared/edit are close to targets but still slightly above (0.06/0.07/0.056 s vs 0.04/0.06/0.05 s); faithful no-op 0.09 s.",
+    "Selective mdoc for Smithy4s executable Scala edits was not completed/benchmarked; executable edits are rejected until sbt/mdoc refresh. Newton runtime API model replacement remains unproven; retained validated API model is used.",
+    "v4.25 native task runner evaluation is blocked because the candidate is not officially released/published.",
+    "Measurements are single-host (Linode g6-dedicated-4, us-sea), warm OS caches unless labelled cold, and not universal rankings; cache/preparation boundaries are stated for every row.",
+    "Verification is exhaustive for route/content/API checks over published canonical pages; browser/axe checks remain representative samples, not WCAG certification.",
+    "Disney OSPO upstream content/policy text, hero image, React source and catalogue snapshot are not published pending permission; public repos contain only independently authored tooling/evidence."
+  ]
+}

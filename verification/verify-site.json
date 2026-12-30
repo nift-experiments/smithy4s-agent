@@ -1,0 +1,28 @@
+{
+  "project": "smithy4s",
+  "variant": "agent",
+  "stats": {
+    "expected_routes": 69,
+    "produced_routes": 69,
+    "missing_routes": 0,
+    "extra_routes": 0,
+    "pages_compared": 69,
+    "code_blocks_baseline_total": 327,
+    "content_mismatches": 0,
+    "link_audit": {
+      "links_checked": 574,
+      "anchors_checked": 0,
+      "missing_targets": 0,
+      "issues_count": 0,
+      "issues_sample": []
+    },
+    "mdoc_example_preserved": true,
+    "search_docs": 70,
+    "search_index_bytes": 298527,
+    "issues_count": 0,
+    "issues_sample": [],
+    "seconds": 1.559
+  },
+  "issues_count": 0,
+  "issues": []
+}
