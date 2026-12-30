@@ -1,0 +1,502 @@
+{
+  "project": "smithy4s",
+  "host": "g6-dedicated-4 4vCPU/8GiB us-sea",
+  "date": "2026-12-30T08:48:31Z",
+  "upstream": {
+    "mdoc_cold_seconds": 307.12,
+    "mdoc_cold_peak_rss_mib": 2281.74,
+    "mdoc_warm_nochange_seconds": 89.02,
+    "mdoc_warm_peak_rss_mib": 1736.03,
+    "docusaurus_cold": {
+      "n": 2,
+      "median": 12.4689,
+      "min": 11.0598,
+      "max": 13.878,
+      "samples": [
+        11.0598,
+        13.878
+      ]
+    },
+    "docusaurus_warm": {
+      "n": 2,
+      "median": 11.1239,
+      "min": 11.0839,
+      "max": 11.1638,
+      "samples": [
+        11.0839,
+        11.1638
+      ]
+    },
+    "docusaurus_doc_edit": {
+      "n": 1,
+      "median": 11.6211,
+      "min": 11.6211,
+      "max": 11.6211,
+      "samples": [
+        11.6211
+      ]
+    },
+    "docusaurus_nav_edit": {
+      "n": 1,
+      "median": 11.7642,
+      "min": 11.7642,
+      "max": 11.7642,
+      "samples": [
+        11.7642
+      ]
+    },
+    "output": {
+      "files": 171,
+      "bytes": 7864265,
+      "html_pages": 69,
+      "js_bytes": 1464586,
+      "js_files": 82,
+      "css_bytes": 85068,
+      "top_js": [
+        [
+          "assets/js/main.7b09f04c.js",
+          475062
+        ],
+        [
+          "assets/js/ed48814e.eb43c9d7.js",
+          191907
+        ],
+        [
+          "assets/js/8591.f6ea5852.js",
+          104904
+        ],
+        [
+          "assets/js/65d238c9.376d598e.js",
+          32385
+        ],
+        [
+          "assets/js/4c6eaeba.3915c347.js",
+          29140
+        ],
+        [
+          "assets/js/8e808553.121a212d.js",
+          28487
+        ],
+        [
+          "assets/js/17896441.7eb217da.js",
+          25916
+        ],
+        [
+          "assets/js/9fdf3b33.8658f1d8.js",
+          22239
+        ],
+        [
+          "assets/js/23081d83.82144009.js",
+          21555
+        ],
+        [
+          "assets/js/183838e1.eb0ecc2f.js",
+          21542
+        ]
+      ]
+    },
+    "initial_js": {
+      "initial_js_bytes": 482111,
+      "scripts": [
+        [
+          "/smithy4s/assets/js/runtime~main.c6721efa.js",
+          7049
+        ],
+        [
+          "/smithy4s/assets/js/main.7b09f04c.js",
+          475062
+        ]
+      ]
+    }
+  },
+  "faithful": {
+    "cold": {
+      "n": 5,
+      "median": 5.3314,
+      "min": 5.2375,
+      "max": 5.4074,
+      "samples": [
+        5.2375,
+        5.2765,
+        5.3314,
+        5.3349,
+        5.4074
+      ]
+    },
+    "warm_nochange": {
+      "n": 5,
+      "median": 5.3115,
+      "min": 5.2697,
+      "max": 5.3988,
+      "samples": [
+        5.2697,
+        5.2735,
+        5.3115,
+        5.3745,
+        5.3988
+      ]
+    },
+    "cold_breakdown": [
+      {
+        "prep": 5.2072,
+        "nift": 0.1277,
+        "prep_rss": 59.58,
+        "nift_rss": 11.56
+      },
+      {
+        "prep": 5.2155,
+        "nift": 0.1159,
+        "prep_rss": 60.17,
+        "nift_rss": 11.44
+      },
+      {
+        "prep": 5.1474,
+        "nift": 0.1291,
+        "prep_rss": 59.7,
+        "nift_rss": 11.49
+      },
+      {
+        "prep": 5.1184,
+        "nift": 0.1191,
+        "prep_rss": 59.59,
+        "nift_rss": 11.3
+      },
+      {
+        "prep": 5.2821,
+        "nift": 0.1253,
+        "prep_rss": 59.64,
+        "nift_rss": 11.69
+      }
+    ],
+    "nift_nochange": {
+      "n": 5,
+      "median": 0.122,
+      "min": 0.1152,
+      "max": 0.1278,
+      "samples": [
+        0.1152,
+        0.1218,
+        0.122,
+        0.1237,
+        0.1278
+      ]
+    },
+    "complete_cold_with_mdoc": 312.45,
+    "complete_warm_with_mdoc": 94.33,
+    "output": {
+      "files": 83,
+      "bytes": 2906213,
+      "html_pages": 69,
+      "js_bytes": 5475,
+      "js_files": 1,
+      "css_bytes": 92207,
+      "top_js": [
+        [
+          "assets/app.js",
+          5475
+        ]
+      ]
+    },
+    "template_edit_nift": {
+      "n": 5,
+      "median": 0.1211,
+      "min": 0.1134,
+      "max": 0.1254,
+      "samples": [
+        0.1134,
+        0.1178,
+        0.1211,
+        0.1221,
+        0.1254
+      ]
+    },
+    "navigation_edit_complete": {
+      "n": 2,
+      "median": 5.2465,
+      "min": 5.1923,
+      "max": 5.3006,
+      "samples": [
+        5.1923,
+        5.3006
+      ]
+    },
+    "navigation_edit_breakdown": [
+      {
+        "prep": 5.0742,
+        "nift": 0.1181
+      },
+      {
+        "prep": 5.181,
+        "nift": 0.1196
+      }
+    ],
+    "guide_edit_complete_without_mdoc": {
+      "n": 3,
+      "median": 5.2969,
+      "min": 5.2479,
+      "max": 5.3458,
+      "samples": [
+        5.2479,
+        5.2969,
+        5.3458
+      ]
+    },
+    "guide_edit_breakdown": [
+      {
+        "prep": 5.1282,
+        "nift": 0.1197
+      },
+      {
+        "prep": 5.1752,
+        "nift": 0.1217
+      },
+      {
+        "prep": 5.2267,
+        "nift": 0.1191
+      }
+    ],
+    "search_index_stage": {
+      "n": 5,
+      "median": 1.0906,
+      "min": 1.0845,
+      "max": 1.1293,
+      "samples": [
+        1.0845,
+        1.0903,
+        1.0906,
+        1.116,
+        1.1293
+      ]
+    },
+    "targeted_guide": {
+      "n": 5,
+      "median": 0.0105,
+      "min": 0.0096,
+      "max": 0.0131,
+      "samples": [
+        0.0096,
+        0.01,
+        0.0105,
+        0.0107,
+        0.0131
+      ]
+    },
+    "targeted_doc": {
+      "n": 5,
+      "median": 0.0103,
+      "min": 0.0099,
+      "max": 0.0117,
+      "samples": [
+        0.0099,
+        0.01,
+        0.0103,
+        0.0109,
+        0.0117
+      ]
+    },
+    "initial_js": {
+      "initial_js_bytes": 5475,
+      "scripts": [
+        [
+          "/smithy4s/assets/app.js",
+          5475
+        ]
+      ]
+    }
+  },
+  "agent": {
+    "cold": {
+      "n": 5,
+      "median": 5.2972,
+      "min": 5.2497,
+      "max": 5.3148,
+      "samples": [
+        5.2497,
+        5.2746,
+        5.2972,
+        5.3059,
+        5.3148
+      ]
+    },
+    "warm_nochange": {
+      "n": 5,
+      "median": 5.28,
+      "min": 5.1935,
+      "max": 5.4554,
+      "samples": [
+        5.1935,
+        5.2128,
+        5.28,
+        5.2808,
+        5.4554
+      ]
+    },
+    "cold_breakdown": [
+      {
+        "prep": 5.2636,
+        "nift": 0.0512,
+        "prep_rss": 59.72,
+        "nift_rss": 9.96
+      },
+      {
+        "prep": 5.1998,
+        "nift": 0.0499,
+        "prep_rss": 59.69,
+        "nift_rss": 10.22
+      },
+      {
+        "prep": 5.2619,
+        "nift": 0.044,
+        "prep_rss": 59.73,
+        "nift_rss": 9.88
+      },
+      {
+        "prep": 5.224,
+        "nift": 0.0506,
+        "prep_rss": 59.71,
+        "nift_rss": 10.22
+      },
+      {
+        "prep": 5.2489,
+        "nift": 0.0483,
+        "prep_rss": 60.15,
+        "nift_rss": 10.63
+      }
+    ],
+    "nift_nochange": {
+      "n": 5,
+      "median": 0.049,
+      "min": 0.0416,
+      "max": 0.0533,
+      "samples": [
+        0.0416,
+        0.049,
+        0.049,
+        0.0503,
+        0.0533
+      ]
+    },
+    "complete_cold_with_mdoc": 312.42,
+    "complete_warm_with_mdoc": 94.3,
+    "output": {
+      "files": 83,
+      "bytes": 1739521,
+      "html_pages": 69,
+      "js_bytes": 6118,
+      "js_files": 1,
+      "css_bytes": 9403,
+      "top_js": [
+        [
+          "assets/site.js",
+          6118
+        ]
+      ]
+    },
+    "template_edit_nift": {
+      "n": 5,
+      "median": 0.0509,
+      "min": 0.0503,
+      "max": 0.0542,
+      "samples": [
+        0.0503,
+        0.0505,
+        0.0509,
+        0.0518,
+        0.0542
+      ]
+    },
+    "navigation_edit_complete": {
+      "n": 2,
+      "median": 5.4744,
+      "min": 5.4224,
+      "max": 5.5264,
+      "samples": [
+        5.4224,
+        5.5264
+      ]
+    },
+    "navigation_edit_breakdown": [
+      {
+        "prep": 5.4735,
+        "nift": 0.0529
+      },
+      {
+        "prep": 5.372,
+        "nift": 0.0504
+      }
+    ],
+    "guide_edit_complete_without_mdoc": {
+      "n": 3,
+      "median": 5.1888,
+      "min": 5.1439,
+      "max": 5.2354,
+      "samples": [
+        5.1439,
+        5.1888,
+        5.2354
+      ]
+    },
+    "guide_edit_breakdown": [
+      {
+        "prep": 5.1858,
+        "nift": 0.0496
+      },
+      {
+        "prep": 5.088,
+        "nift": 0.0559
+      },
+      {
+        "prep": 5.1315,
+        "nift": 0.0573
+      }
+    ],
+    "search_index_stage": {
+      "n": 5,
+      "median": 1.0943,
+      "min": 1.0691,
+      "max": 1.1328,
+      "samples": [
+        1.0691,
+        1.0752,
+        1.0943,
+        1.0979,
+        1.1328
+      ]
+    },
+    "targeted_guide": {
+      "n": 5,
+      "median": 0.0069,
+      "min": 0.0065,
+      "max": 0.0078,
+      "samples": [
+        0.0065,
+        0.0066,
+        0.0069,
+        0.0076,
+        0.0078
+      ]
+    },
+    "targeted_doc": {
+      "n": 5,
+      "median": 0.0072,
+      "min": 0.0068,
+      "max": 0.0073,
+      "samples": [
+        0.0068,
+        0.0069,
+        0.0072,
+        0.0073,
+        0.0073
+      ]
+    },
+    "initial_js": {
+      "initial_js_bytes": 6118,
+      "scripts": [
+        [
+          "/smithy4s/assets/site.js",
+          6118
+        ]
+      ]
+    }
+  }
+}
