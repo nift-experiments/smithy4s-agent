@@ -1,0 +1,20 @@
+{
+  "repos": [
+    "newton-physics",
+    "newton-physics-agent",
+    "openusd",
+    "openusd-agent"
+  ],
+  "verified": true,
+  "checks": [
+    "notebook_workers/ThreadPoolExecutor present in both Newton repos",
+    "_par_maps/_par_extract/jobs present in both OpenUSD repos",
+    "py_compile pass"
+  ],
+  "commits": {
+    "newton-physics": "bad2559",
+    "newton-physics-agent": "dae05f1",
+    "openusd": "cbb9174",
+    "openusd-agent": "5c8d081"
+  }
+}

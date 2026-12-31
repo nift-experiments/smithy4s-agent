@@ -32,3 +32,10 @@ Rules:
 - Smithy4s complete cold sbt/mdoc measured 350.08 s + publication 8.19 s = 358.27 s (80 files, 0 errors); no unsafe optimisation retained.
 - MaterialX complete Doxygen-to-site not measured; invalid Doxygen config attempt recorded, no value substituted.
 - Round 6 evidence in `benchmarks/{results.json,optimisation-comparison.json}`; task-cache external-source safety remains an explicit limitation.
+
+## Round 7 — Specialist pipeline optimisation, reproducibility and certification
+
+- Actual Round 6 implementation scripts are now published in the four affected repositories (Newton `prepare2.py`/`publish.py` notebook workers; OpenUSD `doxygen_extract.py` parallel extraction and `api_build2.py`), verified from fresh `git clone` of GitHub and `py_compile`.
+- MaterialX valid complete cache-empty pipeline established: faithful 6.39 s / agent 6.43 s wall (Doxygen ~1.85 s + extraction 0.53 s + publication ~4.0 s; 324 compounds / 326 XML; target <10 s met).
+- Retained Round 6 specialist results: OpenUSD complete 79.65 s (parallel extraction 15.84 s vs 43.36 s); Newton complete 334.47 s; Smithy4s complete stages 358.27 s; prepared/no-op/edit Round 5.1 values retained and labelled.
+- Fresh ten-variant certification, safe external-input v4.25 caching, full cache corruption/portability and some structural mutation tests remain open; report and checker updated to distinguish fresh vs retained evidence.

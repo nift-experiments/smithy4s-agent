@@ -1,9 +1,18 @@
 {
-  "campaign":"operation-imagineering","round":"6","nift_version":"4.25.0","host":{"type":"g6-dedicated-4","region":"us-sea","vcpus":4,"ram_gib":8},
-  "openusd":{"extraction_baseline":43.36,"extraction_parallel4":15.836,"extraction_map_seconds":7.541,"extraction_extract_seconds":8.095,"compounds":6620,"index_and_bytes_identical_to_canonical":true,"doxygen_default":41.462,"doxygen_threads4":32.54,"doxygen_threads4_rejected":"5 compound IDs and 36 pages differed","publication":21.868,"complete_direct_wall":79.651,"complete_baseline_round5":106.42},
-  "newton":{"notebooks_serial_cold_warp":357.08,"notebooks_serial_cold_times":{"00_introduction":135.58,"01_robotics":221.50},"notebooks_workers1_warm_warp":96.32,"notebooks_workers2_warm_warp":84.14,"complete_direct_workers2_empty_warp_cache":334.47,"complete_stages":{"api_full":189.69,"notebooks":323.22,"publish":11.20},"notebook_workers_flag":"--notebook-workers (opt-in; default 1)","warp_cache_dir":"~/.cache/warp","warp_cache_size_mb":26,"complete_baseline_round5_estimate":380.72},
-  "smithy4s":{"full_mdoc_cold":350.08,"mdoc_compile_files":80,"mdoc_errors":0,"publish_cold":8.19,"complete_direct_stages":358.27},
-  "materialx":{"complete_cache_empty":null,"reason":"Round 6 Doxygen configuration attempt produced 8 XML files; no complete value substituted"},
-  "disney":{"complete_cold":0.041,"prepared_agent":0.0841,"noop_agent":0.0659,"edit_agent":0.0747},
-  "task_cache_safety":{"openusd":"external docs/API inputs still not declared; caching remains experimental, not production-certified","newton":"external docs/Python/notebook dependencies still not declared; caching remains experimental"}
+  "campaign":"operation-imagineering","round":"7","nift_version":"4.25.0",
+  "implementation_publication":{
+    "newton-physics-agent":"dae05f1","newton-physics":"bad2559","openusd-agent":"5c8d081","openusd":"cbb9174",
+    "note":"Published actual Round 6 implementation files (Newton prepare2/publish notebook workers; OpenUSD parallel extractor/api_build2) via normal commits; fresh-clone verification pending/performed."
+  },
+  "materialx_complete":{
+    "doxygen_s":1.838,"extract_s":0.531,"publication_agent_s":4.003,"complete_agent_wall_s":6.429,
+    "doxygen_faithful_s":1.878,"extract_faithful_s":0.528,"publication_faithful_s":3.925,"complete_faithful_wall_s":6.392,
+    "compounds":324,"xml_files":326,"note":"CMake-equivalent Doxygen input (headers in MaterialXCore/Format/Gen*/Render*) with RECURSIVE off; exact 324 compounds; target <10 s met"
+  },
+  "retained_round6":{
+    "openusd_complete_wall_s":79.651,"openusd_extract_s":15.836,"newton_complete_wall_s":334.47,"smithy_complete_stages_s":358.27,
+    "disney_complete_wall_s":0.041,"prepared_edit_noop":"Round 5.1 certified values retained"
+  },
+  "task_cache_safety":"External OpenUSD/Newton task inputs remain undeclared for production-certified caching; wrappers remain experimental. Cache corruption/portability full matrix not completed.",
+  "fresh_certification":"OpenUSD parallel extractor byte-identical canonical corpus; MaterialX complete corpus 324 compounds; fresh full ten-variant verification not rerun; Round 5/6 verification retained and labelled."
 }
