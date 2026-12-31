@@ -15,3 +15,11 @@ Read `README.md`, `MIGRATION.md`, `ATTRIBUTION.md`, `investigation/` and `verifi
 - Certified v4.25.0 medians for this variant: `{"prepared": 0.1817, "noop": 0.1477, "edit": 0.7644}` (raw samples, 95% CIs, RSS and rebuilt counts in `benchmarks/round51-bench.json`).
 - Round 5 mixed-state prepared-input values are withdrawn; historical evidence remains available in repository history/tags.
 - Round 5.1 uses ordinary commits; tags `round1`–`round5` preserve prior revisions.
+
+## Round 5.2 — Final housekeeping and certification integrity
+
+- Report editorial reconciliation and strengthened consistency checker: structured `data-measurement` identifiers validate 30 paired measurements, output sizes, cold/cached IDs, canonical counts, negative controls, stale-text exclusion and architecture spacing; 6/6 checker negative controls detected.
+- Benchmark harness strictness updated: no-change requires explicitly `rebuilt == 0`; Round 5.1 raw audit confirmed all no-change rebuilt counts were 0 and prepared counts matched expected pages; edit baseline-settling qualification documented.
+- Newton bounded investigation: 268 s vs 370 s notebook observation attributed to CPU contention with concurrent Sphinx -j4 API extraction on the same 4-vCPU host, not a source/workload regression; deeper notebook parallelism/Warp caching remains optional specialist work. See `benchmarks/round52-investigation.json`.
+- OpenUSD/Newton v4.25 external-source wrapper tasks are explicitly marked experimental; caching is not production-certified until external documentation/source inputs are declared via project-relative manifests/hash-stamps.
+- Round 5.1 measurements retained with statistical/qualification notes; historical round tags preserved; normal commit only.

@@ -1,0 +1,24 @@
+{
+  "round": "5.2",
+  "newton_investigation": {
+    "finding": "The 369.98 s empty-cache notebook execution in Round 5 ran concurrently with Sphinx -j4 API extraction on the same 4-vCPU host; earlier uncontended notebook execution was 268 s (1:45.6 + 2:42.0) and a single-notebook refresh was 142.26 s. The increase is consistent with CPU contention from parallel extraction, not a pinned source/workload change.",
+    "complete_pipeline": "Retained Round 5 complete wall 380.72 s = max(167.64 s API -j4, 369.98 s notebooks) + 10.74 s publication; a newly directly timed serial complete pipeline was not rerun in Round 5.2.",
+    "optimization_opportunities": [
+      "Persistent kernel/process reuse",
+      "Notebook worker parallelism with CPU oversubscription accounting",
+      "Warp compiled-kernel cache reuse",
+      "Shared API registry across faithful/agent"
+    ],
+    "correctness": "No notebook cells, scientific parameters or outputs were altered; no cache-empty timing was replaced by cached output."
+  },
+  "task_cache_safety": {
+    "openusd": "External docs/API JSON not fully represented by project-relative task inputs; wrapper configurations marked experimental, not production-certified for caching.",
+    "newton": "External docs/Python source and notebook dependencies not fully represented; wrapper configurations marked experimental, not production-certified.",
+    "materialx_smithy4s_disney": "Sources staged inside repository; shared-cache worktree tests bounded to Disney evaluation."
+  },
+  "benchmark_qualifications": [
+    "Round 5.1 no-change rebuilt counts were post-hoc confirmed all explicitly 0.",
+    "Round 5.1 edit loops restored authored source after each observation; generated output baseline settlement before each synthetic edit was not explicitly forced and is qualified.",
+    "95% intervals are approximate normal mean intervals, not median or paired-ratio intervals; some exceed 3% relative precision."
+  ]
+}

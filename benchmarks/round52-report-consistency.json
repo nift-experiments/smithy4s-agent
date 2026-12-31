@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "errors": [],
+  "checks": "30 paired measurements, sizes, cold/cached ids, canonical counts, negative controls, stale-text and spacing checks",
+  "negative_controls": [
+    {
+      "control": "swapped_variant",
+      "detected": true,
+      "errors": [
+        "openusd.faithful.prepared: expected 3.60 s, got ['4.15 s']"
+      ]
+    },
+    {
+      "control": "stale_round5_value",
+      "detected": true,
+      "errors": [
+        "forbidden stale text present: 1.03 s faithful"
+      ]
+    },
+    {
+      "control": "unit_conversion_error",
+      "detected": true,
+      "errors": [
+        "newton.agent.prepared: expected 617 ms, got ['0.617 ms']"
+      ]
+    },
+    {
+      "control": "wrong_page_total",
+      "detected": true,
+      "errors": [
+        "missing required text: 7,500"
+      ]
+    },
+    {
+      "control": "wrong_verification_total",
+      "detected": true,
+      "errors": [
+        "forbidden stale text present: 67,522 members/signatures"
+      ]
+    },
+    {
+      "control": "misleading_complete_label",
+      "detected": true,
+      "errors": [
+        "missing required text: Retained Round 5 complete cache-empty measurements",
+        "forbidden stale text present: Fresh Round 5.1 certified complete cache-empty"
+      ]
+    }
+  ]
+}
