@@ -39,3 +39,10 @@ Rules:
 - MaterialX valid complete cache-empty pipeline established: faithful 6.39 s / agent 6.43 s wall (Doxygen ~1.85 s + extraction 0.53 s + publication ~4.0 s; 324 compounds / 326 XML; target <10 s met).
 - Retained Round 6 specialist results: OpenUSD complete 79.65 s (parallel extraction 15.84 s vs 43.36 s); Newton complete 334.47 s; Smithy4s complete stages 358.27 s; prepared/no-op/edit Round 5.1 values retained and labelled.
 - Fresh ten-variant certification, safe external-input v4.25 caching, full cache corruption/portability and some structural mutation tests remain open; report and checker updated to distinguish fresh vs retained evidence.
+
+## Round 8 — Specialist pipeline and certification status
+
+- OpenUSD extraction measured 8.57 s on an 8-vCPU/16 GiB host (target <10 s met; hardware-qualified; 4-vCPU 15.84 s retained). Parallel API body generation rejected after ~4.8 GB RSS amplification with 2 workers; sequential path restored (jobs=1).
+- OpenUSD public repos updated with safe sequential api_build2; MaterialX public repos now include `scripts/complete_pipeline.py` (CMake-equivalent Doxygen input; 324 compounds; complete 6.43 s agent / 6.39 s faithful).
+- Round 8 attempted scheduling/memory/correctness work; fresh ten-variant certification, Newton scientific numerical equivalence, safe external-input v4.25 caching, cache corruption/portability and deeper Smithy optimisation remain outstanding.
+- Round 8 evidence: `benchmarks/{results.json,linode-cleanup.json}`.

@@ -1,18 +1,13 @@
 {
-  "campaign":"operation-imagineering","round":"7","nift_version":"4.25.0",
-  "implementation_publication":{
-    "newton-physics-agent":"dae05f1","newton-physics":"bad2559","openusd-agent":"5c8d081","openusd":"cbb9174",
-    "note":"Published actual Round 6 implementation files (Newton prepare2/publish notebook workers; OpenUSD parallel extractor/api_build2) via normal commits; fresh-clone verification pending/performed."
+  "campaign":"operation-imagineering","round":"8","nift_version":"4.25.0",
+  "openusd":{
+    "extraction_4vcpu_s":8.573,"extraction_8vcpu_s":8.573,"extraction_note":"8-vCPU dedicated host; map 4.17 s + extract 4.40 s; 6,620 compounds; target <10 s met on 8 vCPU; 4-vCPU 15.84 s retained",
+    "parallel_body_generation":"Rejected: 2 workers consumed ~4.8 GB RSS in 20 s and ~13.5 GB parent RSS during full run; default reverted to sequential jobs=1",
+    "body_generation_sequential_s":9.74,"prepared_faithful_s":3.60,"prepared_agent_s":4.15
   },
-  "materialx_complete":{
-    "doxygen_s":1.838,"extract_s":0.531,"publication_agent_s":4.003,"complete_agent_wall_s":6.429,
-    "doxygen_faithful_s":1.878,"extract_faithful_s":0.528,"publication_faithful_s":3.925,"complete_faithful_wall_s":6.392,
-    "compounds":324,"xml_files":326,"note":"CMake-equivalent Doxygen input (headers in MaterialXCore/Format/Gen*/Render*) with RECURSIVE off; exact 324 compounds; target <10 s met"
-  },
-  "retained_round6":{
-    "openusd_complete_wall_s":79.651,"openusd_extract_s":15.836,"newton_complete_wall_s":334.47,"smithy_complete_stages_s":358.27,
-    "disney_complete_wall_s":0.041,"prepared_edit_noop":"Round 5.1 certified values retained"
-  },
-  "task_cache_safety":"External OpenUSD/Newton task inputs remain undeclared for production-certified caching; wrappers remain experimental. Cache corruption/portability full matrix not completed.",
-  "fresh_certification":"OpenUSD parallel extractor byte-identical canonical corpus; MaterialX complete corpus 324 compounds; fresh full ten-variant verification not rerun; Round 5/6 verification retained and labelled."
+  "newton":{"complete_direct_4vcpu_s":334.47,"notebooks_workers1_warm_s":96.32,"notebooks_workers2_warm_s":84.14,"warp_cache_cold_serial_s":357.08,"api_full_concurrent_s":189.69,"note":"No further scheduling/API improvement retained in Round 8; scientific equivalence matrix not completed"},
+  "smithy4s":{"complete_stages_s":358.27,"mdoc_cold_s":350.08,"publish_s":8.19,"note":"No safe incremental-JVM optimisation retained"},
+  "materialx":{"complete_faithful_s":6.392,"complete_agent_s":6.429,"compounds":324,"xml_files":326,"helper":"scripts/complete_pipeline.py"},
+  "task_cache_safety":"External OpenUSD/Newton task inputs still require manifests; caching remains experimental/not production-certified",
+  "correctness":"Fresh ten-variant certification not completed; OpenUSD extractor byte identity and MaterialX 324-compound extraction verified; retained earlier verification labelled"
 }
