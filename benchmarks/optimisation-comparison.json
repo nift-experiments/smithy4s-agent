@@ -1,0 +1,22 @@
+{
+  "campaign": "operation-imagineering",
+  "round": "6",
+  "nift_version": "4.25.0",
+  "direct_complete_pipelines": {
+    "openusd_agent": {"total_wall": 79.651, "doxygen": 41.462, "extract": 15.836, "publish": 21.868, "baseline_round5": 106.42},
+    "newton_agent": {"total_wall": 334.47, "api_full": 189.69, "notebooks_workers2_empty_warp_cache": 323.22, "publish": 11.20, "baseline_estimate_round5": 380.72},
+    "smithy4s_agent": {"total_stages": 358.27, "full_mdoc_cold": 350.08, "publish": 8.19},
+    "disney_agent": {"total_wall": 0.041, "boundary": "source retained; frozen catalogue source"},
+    "materialx_agent": {"total_wall": null, "note": "Doxygen configuration attempt produced only 8 XML files; complete cache-empty not measured"}
+  },
+  "optimisations": [
+    {"name":"OpenUSD parallel XML extraction","baseline_seconds":43.36,"modified_seconds":15.836,"improvement":"2.74x","correctness":"Byte-identical compound JSON and index versus canonical corpus","decision":"retain","detail":"4-worker fork pool for map parsing and compound extraction; cold map 7.54 s + extract 8.10 s"},
+    {"name":"OpenUSD Doxygen NUM_PROC_THREADS=4","baseline_seconds":42.15,"modified_seconds":32.54,"improvement":"1.30x","correctness":"Rejected: 5 compound IDs and 36 pages differed from canonical corpus","decision":"revert"},
+    {"name":"Newton notebook workers=2 with warm Warp kernel cache","baseline_seconds":96.32,"modified_seconds":84.14,"improvement":"1.14x","correctness":"Notebooks executed; outputs generated; worker flag opt-in","decision":"retain as opt-in","detail":"workers=1 warm 96.32 s vs workers=2 84.14 s"},
+    {"name":"Newton Warp compiled-kernel cache reuse","baseline_seconds":357.08,"modified_seconds":96.32,"improvement":"3.71x","correctness":"Same notebook execution; cache is bounded computational cache, not cache-empty","decision":"retain as computational cache boundary"},
+    {"name":"Newton direct complete cold pipeline with notebook workers=2","baseline_seconds":380.72,"modified_seconds":334.47,"improvement":"1.14x direct vs prior estimate","correctness":"Fresh empty-cache notebooks and API regeneration; direct wall measured","decision":"retain opt-in worker flag","detail":"API 189.69 s and notebooks 323.22 s ran concurrently; notebooks contend with Sphinx -j4"},
+    {"name":"Smithy4s full mdoc cold","baseline_seconds":null,"modified_seconds":350.08,"improvement":"measured baseline only","correctness":"Full sbt/mdoc compiled 80 files with 0 errors; cold publication 8.19 s","decision":"no optimisation in Round 6"},
+    {"name":"MaterialX complete Doxygen-to-site","baseline_seconds":null,"modified_seconds":null,"improvement":"not measured","correctness":"Doxygen config attempt invalid (8 XML files); no value substituted","decision":"not measured"}
+  ],
+  "correctness_notes": ["OpenUSD parallel extractor output matches canonical r5 index and compound bytes","Newton notebook worker outputs were generated and publication succeeded; fresh full verification not rerun in Round 6","Round 5.1 prepared/no-op/edit values retained and labelled with qualification","External-source OpenUSD/Newton v4.25 caching remains experimental; no unsafe cache certification claimed"]
+}

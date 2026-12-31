@@ -23,3 +23,11 @@ Read `README.md`, `MIGRATION.md`, `ATTRIBUTION.md`, `investigation/` and `verifi
 - Newton bounded investigation: 268 s vs 370 s notebook observation attributed to CPU contention with concurrent Sphinx -j4 API extraction on the same 4-vCPU host, not a source/workload regression; deeper notebook parallelism/Warp caching remains optional specialist work. See `benchmarks/round52-investigation.json`.
 - OpenUSD/Newton v4.25 external-source wrapper tasks are explicitly marked experimental; caching is not production-certified until external documentation/source inputs are declared via project-relative manifests/hash-stamps.
 - Round 5.1 measurements retained with statistical/qualification notes; historical round tags preserved; normal commit only.
+
+## Round 6 — Optimisation and measurement campaign
+
+- OpenUSD parallel XML extraction: cold 43.36 s → 15.84 s (2.74×), byte-identical 6,620-compound canonical output; direct complete cache-empty pipeline 106.42 s → 79.65 s. Doxygen NUM_PROC_THREADS=4 attempt 42.15 → 32.54 s rejected (5 compound IDs/36 pages changed).
+- Newton notebook worker architecture implemented (`--notebook-workers`, opt-in): warm Warp-cache execution 96.32 s (1 worker) → 84.14 s (2 workers); Warp kernel cache reuse 357.08 s cold → 96.32 s warm; direct complete cold pipeline with workers=2 measured 334.47 s wall (vs 380.72 s prior estimate). Notebook/Sphinx contention observed.
+- Smithy4s complete cold sbt/mdoc measured 350.08 s + publication 8.19 s = 358.27 s (80 files, 0 errors); no unsafe optimisation retained.
+- MaterialX complete Doxygen-to-site not measured; invalid Doxygen config attempt recorded, no value substituted.
+- Round 6 evidence in `benchmarks/{results.json,optimisation-comparison.json}`; task-cache external-source safety remains an explicit limitation.
