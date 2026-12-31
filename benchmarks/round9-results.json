@@ -1,0 +1,319 @@
+{
+  "clean_publish_seconds": 2.039,
+  "warm_mdoc": {
+    "wall_seconds": 68.21,
+    "publish": {
+      "seconds": 2.161,
+      "returncode": 0,
+      "result": {
+        "ok": true,
+        "prep": {
+          "changed_docs": [
+            "01-overview/01-intro.md",
+            "01-overview/02-quickstart.md",
+            "01-overview/03-installation.md",
+            "01-overview/04-cli.md",
+            "01-overview/05-sharing-specs.md",
+            "01-overview/06-handlers.md",
+            "01-overview/07-stubs.md",
+            "02-the-smithy-idl/01-smithy-idl.md",
+            "02-the-smithy-idl/02-traits.md",
+            "02-the-smithy-idl/03-editor-support.md",
+            "02.1-serialisation/01-serialisation.md",
+            "02.1-serialisation/document.md",
+            "02.1-serialisation/json.mdx",
+            "02.1-serialisation/protobuf.mdx",
+            "02.1-serialisation/urlform.md",
+            "02.1-serialisation/xml.mdx",
+            "03-protocols/01-protocols.md",
+            "03-protocols/02-definition.md",
+            "03-protocols/03-aws/01-aws.md",
+            "03-protocols/03-aws/02-localstack.md",
+            "03-protocols/03-aws/03-middleware.md",
+            "03-protocols/04-simple-rest-json/01-overview.md",
+            "03-protocols/04-simple-rest-json/02-server.md",
+            "03-protocols/04-simple-rest-json/03-client.md",
+            "03-protocols/04-simple-rest-json/04-openapi.md",
+            "03-protocols/05-compliance-tests.md",
+            "03-protocols/06-deriving-cli.md",
+            "03-protocols/07-protobuf-grpc/01-protobuf.md",
+            "03-protocols/alloy.md",
+            "04-codegen/01-customisation/01-packed-inputs.md",
+            "04-codegen/01-customisation/02-adts.md",
+            "04-codegen/01-customisation/03-collections.md",
+            "04-codegen/01-customisation/04-refinements.md",
+            "04-codegen/01-customisation/05-unwrapping.md",
+            "04-codegen/01-customisation/06-default-rendering.md",
+            "04-codegen/01-customisation/07-error-unions.md",
+            "04-codegen/01-customisation/08-wildcard.md",
+            "04-codegen/01-customisation/09-typeclass.md",
+            "04-codegen/01-customisation/10-service-product.md",
+            "04-codegen/01-customisation/11-no-stacktrace.md",
+            "04-codegen/01-customisation/12-open-enums.md",
+            "04-codegen/01-customisation/13-nullable-values.md",
+            "04-codegen/01-customisation/14-managing-code-size.md",
+            "04-codegen/01-customisation/15-scala-imports.md",
+            "04-codegen/01-customisation/16-binary-compatibility.md",
+            "04-codegen/01-customisation/17-hint-bindings.md",
+            "04-codegen/01-customisation/18-package-remapping.md",
+            "04-codegen/01-customisation/18-validated-newtypes.md",
+            "04-codegen/01-customisation/19-optics.md",
+            "04-codegen/01-customisation/20-unpacked-outputs.md",
+            "04-codegen/02-unions.md",
+            "04-codegen/03-default-values.md",
+            "05-design/01-design.md",
+            "05-design/02-schemas.md",
+            "05-design/03-services.md",
+            "06-guides/cats.mdx",
+            "06-guides/dynamic.md",
+            "06-guides/endpoint-middleware.md",
+            "06-guides/extract-request-info.md",
+            "06-guides/model-preprocessing.md",
+            "06-guides/schema-to-smithy.md",
+            "06-guides/smithy-build-config.md",
+            "06-guides/smithy4s-transformations.md",
+            "06-guides/testing.md",
+            "07-credits.md",
+            "08-known-issues.md",
+            "09-learning-resources.md"
+          ],
+          "extract": {
+            "docs": 67,
+            "rendered": 67,
+            "seconds": 1.837
+          },
+          "assets": {
+            "copied": 0,
+            "unchanged": 8,
+            "seconds": 0.002
+          },
+          "search": {
+            "docs": 70,
+            "parsed": 70,
+            "changed": true,
+            "seconds": 0.044
+          },
+          "track": {
+            "tracked": 69
+          },
+          "seconds": 2.052
+        },
+        "rebuilt": 69,
+        "seconds": 2.1033
+      }
+    }
+  },
+  "invalid_selective_mdoc": {
+    "ok": false,
+    "error": "mdoc failed",
+    "seconds": 3.77,
+    "compiled_files": 0
+  },
+  "api_mutations": null,
+  "certification": {
+    "publish_seconds": 2.039,
+    "rc": 0,
+    "html_total": 69,
+    "publish_json": {
+      "ok": true,
+      "prep": {
+        "changed_docs": [
+          "01-overview/01-intro.md",
+          "01-overview/02-quickstart.md",
+          "01-overview/03-installation.md",
+          "01-overview/04-cli.md",
+          "01-overview/05-sharing-specs.md",
+          "01-overview/06-handlers.md",
+          "01-overview/07-stubs.md",
+          "02-the-smithy-idl/01-smithy-idl.md",
+          "02-the-smithy-idl/02-traits.md",
+          "02-the-smithy-idl/03-editor-support.md",
+          "02.1-serialisation/01-serialisation.md",
+          "02.1-serialisation/document.md",
+          "02.1-serialisation/json.mdx",
+          "02.1-serialisation/protobuf.mdx",
+          "02.1-serialisation/urlform.md",
+          "02.1-serialisation/xml.mdx",
+          "03-protocols/01-protocols.md",
+          "03-protocols/02-definition.md",
+          "03-protocols/03-aws/01-aws.md",
+          "03-protocols/03-aws/02-localstack.md",
+          "03-protocols/03-aws/03-middleware.md",
+          "03-protocols/04-simple-rest-json/01-overview.md",
+          "03-protocols/04-simple-rest-json/02-server.md",
+          "03-protocols/04-simple-rest-json/03-client.md",
+          "03-protocols/04-simple-rest-json/04-openapi.md",
+          "03-protocols/05-compliance-tests.md",
+          "03-protocols/06-deriving-cli.md",
+          "03-protocols/07-protobuf-grpc/01-protobuf.md",
+          "03-protocols/alloy.md",
+          "04-codegen/01-customisation/01-packed-inputs.md",
+          "04-codegen/01-customisation/02-adts.md",
+          "04-codegen/01-customisation/03-collections.md",
+          "04-codegen/01-customisation/04-refinements.md",
+          "04-codegen/01-customisation/05-unwrapping.md",
+          "04-codegen/01-customisation/06-default-rendering.md",
+          "04-codegen/01-customisation/07-error-unions.md",
+          "04-codegen/01-customisation/08-wildcard.md",
+          "04-codegen/01-customisation/09-typeclass.md",
+          "04-codegen/01-customisation/10-service-product.md",
+          "04-codegen/01-customisation/11-no-stacktrace.md",
+          "04-codegen/01-customisation/12-open-enums.md",
+          "04-codegen/01-customisation/13-nullable-values.md",
+          "04-codegen/01-customisation/14-managing-code-size.md",
+          "04-codegen/01-customisation/15-scala-imports.md",
+          "04-codegen/01-customisation/16-binary-compatibility.md",
+          "04-codegen/01-customisation/17-hint-bindings.md",
+          "04-codegen/01-customisation/18-package-remapping.md",
+          "04-codegen/01-customisation/18-validated-newtypes.md",
+          "04-codegen/01-customisation/19-optics.md",
+          "04-codegen/01-customisation/20-unpacked-outputs.md",
+          "04-codegen/02-unions.md",
+          "04-codegen/03-default-values.md",
+          "05-design/01-design.md",
+          "05-design/02-schemas.md",
+          "05-design/03-services.md",
+          "06-guides/cats.mdx",
+          "06-guides/dynamic.md",
+          "06-guides/endpoint-middleware.md",
+          "06-guides/extract-request-info.md",
+          "06-guides/model-preprocessing.md",
+          "06-guides/schema-to-smithy.md",
+          "06-guides/smithy-build-config.md",
+          "06-guides/smithy4s-transformations.md",
+          "06-guides/testing.md",
+          "07-credits.md",
+          "08-known-issues.md",
+          "09-learning-resources.md"
+        ],
+        "extract": {
+          "docs": 67,
+          "rendered": 67,
+          "seconds": 1.727
+        },
+        "assets": {
+          "copied": 0,
+          "unchanged": 8,
+          "seconds": 0.002
+        },
+        "search": {
+          "docs": 70,
+          "parsed": 70,
+          "changed": true,
+          "seconds": 0.044
+        },
+        "track": {
+          "tracked": 69
+        },
+        "seconds": 1.929
+      },
+      "rebuilt": 69,
+      "seconds": 1.9828
+    },
+    "site_issues": 0
+  },
+  "task_cache": {
+    "first_run": {
+      "rc": 0,
+      "status": "executed",
+      "wall_ms": 2189.7,
+      "artifacts": 0
+    },
+    "unchanged": {
+      "rc": 0,
+      "status": "up-to-date",
+      "wall_ms": 18.9,
+      "output_equal": true
+    },
+    "deleted_output_restore": {
+      "rc": 0,
+      "status": "cache-hit",
+      "wall_ms": 55.3,
+      "restored": true,
+      "output_equal": true,
+      "artifacts_restored": 156
+    },
+    "cache_restore_after_state_loss": {
+      "rc": 0,
+      "status": "cache-hit",
+      "wall_ms": 48.5,
+      "output_equal": true,
+      "artifacts_restored": 156
+    },
+    "local_input_change_revert": {
+      "changed_status": "executed",
+      "changed_ms": 674.5,
+      "revert_status": "cache-hit",
+      "revert_ms": 55.8,
+      "output_equal_after_revert": true,
+      "preserved_mtime": true
+    },
+    "cache_corruption": {
+      "verify_rc": 1,
+      "verify_problem": true,
+      "restore_rc": 0,
+      "status": "executed",
+      "reasons": [
+        {
+          "type": "first-run"
+        },
+        {
+          "type": "cache-corrupt",
+          "message": "cached artifact failed integrity verification (public/smithy4s/docs/02.1-serialisation/urlform/index.html)"
+        }
+      ],
+      "recovered_output_equal": true,
+      "verify_sample": "{'ok': False, 'checked_entries': 2, 'checked_objects': 312, 'problems': ['3c93a2ae9b4edeb5fccaa73f077b244afb08cdf236f60994af721707650f325a: cached artifact failed integrity verification: 04ee00adc77b6751305d1c85adb2277be15eca2f95b8baaa277a2d0ec8d7f007', '647f73c026f960badc2b10577245a52d482f0a18d649300bdf4c55cf72b66961: cached artifact failed integrity verification: 04ee00adc77b6751305d1c85adb2277be15eca2f95b8baaa277a2d0ec8d7f007']}"
+    },
+    "shared_relocated_worktree": {
+      "first_rc": 0,
+      "first_status": "executed",
+      "second_rc": 0,
+      "second_status": "cache-hit",
+      "second_ms": 48.9,
+      "artifact_restored": 156,
+      "output_equal": true
+    }
+  },
+  "mutation_tests": true,
+  "negative_site": [
+    [
+      "broken_internal_link",
+      true
+    ],
+    [
+      "broken_anchor",
+      true
+    ],
+    [
+      "missing_page",
+      true
+    ],
+    [
+      "missing_code_example",
+      true
+    ],
+    [
+      "missing_search_entry",
+      true
+    ],
+    [
+      "clean_after",
+      true
+    ]
+  ],
+  "cross_machine": {
+    "rc": 0,
+    "status": "cache-hit",
+    "cache_key": "3c93a2ae9b4edeb5fccaa73f077b244afb08cdf236f60994af721707650f325a",
+    "artifacts_restored": 156,
+    "outputs_match_first_host": true,
+    "html_count": 69,
+    "reasons": [
+      {
+        "type": "first-run"
+      }
+    ],
+    "error": null
+  }
+}

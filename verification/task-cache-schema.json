@@ -1,0 +1,6 @@
+{
+  "schema": "nift-task-cache-schema",
+  "version": 1,
+  "task_runner": "nift-4.25.0",
+  "cache_format": "v1"
+}

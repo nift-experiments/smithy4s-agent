@@ -19,6 +19,39 @@ BASE = '/smithy4s'
 MDOC_RE = re.compile(r'\bmdoc(?:[: ]|$)|scala mdoc')
 FENCE_RE = re.compile(r'(?ms)^[ \t]*(?:```|~~~)[^\n]*\n.*?^[ \t]*(?:```|~~~)[ \t]*$', re.M)
 
+_RENDER_CONV = None
+
+def _smithy_render_init(mdoc_dir):
+    global _RENDER_CONV
+    import prepare_round1 as r1
+    _RENDER_CONV = r1.Converter(Path(mdoc_dir))
+
+def _smithy_render_one(item):
+    rel, body, meta = item
+    import prepare_round1 as r1
+    conv = _RENDER_CONV
+    conv.slug_counts = {}
+    conv.image_copies = {}
+    html, toc = conv.render(body, Path(rel))
+    _soup = r1.BeautifulSoup(html, 'html.parser')
+    if _soup.find('h1') is None:
+        _title = meta.get('title') or ''
+        if _title:
+            _h = r1.BeautifulSoup(f'<h1>{r1.html_escape_title(_title)}</h1>', 'html.parser')
+            html = str(_h) + html
+    if _soup.select_one('.footnote') is not None and not any(r1.clean_text(h.get_text(' ',strip=True))=='Footnotes' for h in _soup.find_all('h2')):
+        html = html + '<h2 id="footnotes">Footnotes</h2>'
+    route = r1.doc_route_for_path(Path(rel))
+    h = r1.BeautifulSoup(html, 'html.parser').find(['h1','h2'])
+    title = meta.get('title') or (r1.clean_text(h.get_text(' ', strip=True)) if h else Path(rel).stem)
+    label = meta.get('sidebar_label') or title
+    ptag = r1.BeautifulSoup(html, 'html.parser').find('p')
+    desc = r1.clean_text(ptag.get_text(' ', strip=True))[:240] if ptag else ''
+    name = route[len(BASE)+1:]
+    rec = {'name': name, 'url': route, 'title': title, 'label': label, 'description': desc, 'toc': toc,
+           'canonical': 'https://disneystreaming.github.io' + route, 'source': rel, 'body': html}
+    return rel, route, rec, dict(conv.image_copies)
+
 def mdoc_variables():
     specs = ROOT/'source'/'specs'
     try:
@@ -73,34 +106,59 @@ def incremental_extract(r1, mdoc_dir: Path, docs: dict, changed_docs: list, nav_
     def route_file(route): return routes_root/(route[len(BASE)+1:])/'index.json'
     all_docs = []
     render_all = assets_changed
+    pending_render = []
+    parsed_docs = {}
     for rel in sorted(docs):
         raw_text = docs[rel]['text']; meta, body = r1.parse_frontmatter(raw_text)
+        parsed_docs[rel] = (meta, body)
         route = route_for(rel); rf = route_file(route)
         existing = None if (render_all or rel in changed_docs) else read_json(rf)
         if existing is None:
-            conv.slug_counts = {}
-            html, toc = conv.render(body, Path(rel))
-            _soup = r1.BeautifulSoup(html, 'html.parser')
-            if _soup.find('h1') is None:
-                _title = meta.get('title') or ''
-                if _title:
-                    _h = r1.BeautifulSoup(f'<h1>{r1.html_escape_title(_title)}</h1>', 'html.parser')
-                    html = str(_h) + html
-            if _soup.select_one('.footnote') is not None and not any(r1.clean_text(h.get_text(' ',strip=True))=='Footnotes' for h in _soup.find_all('h2')):
-                html = html + '<h2 id="footnotes">Footnotes</h2>'
-            h = r1.BeautifulSoup(html, 'html.parser').find(['h1','h2'])
-            title = meta.get('title') or (r1.clean_text(h.get_text(' ', strip=True)) if h else Path(rel).stem)
-            label = meta.get('sidebar_label') or title
-            ptag = r1.BeautifulSoup(html, 'html.parser').find('p')
-            desc = r1.clean_text(ptag.get_text(' ', strip=True))[:240] if ptag else ''
-            name = route[len(BASE)+1:]
-            rec = {'name': name, 'url': route, 'title': title, 'label': label, 'description': desc, 'toc': toc,
-                   'canonical': 'https://disneystreaming.github.io' + route, 'source': rel, 'body': html}
-            write_json_if_changed(rf, rec, compact=True)
-            existing = {'title': title, 'label': label}
+            pending_render.append((rel, body, meta))
+    rendered = {}
+    render_jobs = int(os.environ.get('SMITHY_RENDER_JOBS', str(min(8, os.cpu_count() or 1))))
+    use_parallel = len(pending_render) > 8 and render_jobs > 1
+    if use_parallel:
+        import multiprocessing as mp
+        with mp.get_context('fork').Pool(processes=min(render_jobs, len(pending_render)), initializer=_smithy_render_init, initargs=(str(mdoc_dir),)) as pool:
+            for rel, route, rec, images in pool.imap(_smithy_render_one, pending_render, chunksize=2):
+                rendered[rel] = (route, rec, images)
+    merged_images = {}
+    for rel in sorted(docs):
+        meta, body = parsed_docs[rel]
+        route = route_for(rel); rf = route_file(route)
+        existing = None if (render_all or rel in changed_docs) else read_json(rf)
+        if existing is None:
+            if use_parallel:
+                _route, rec, images = rendered[rel]
+                merged_images.update(images)
+                write_json_if_changed(rf, rec, compact=True)
+                existing = {'title': rec['title'], 'label': rec['label']}
+            else:
+                conv.slug_counts = {}; conv.image_copies = {}
+                html, toc = conv.render(body, Path(rel))
+                merged_images.update(conv.image_copies)
+                _soup = r1.BeautifulSoup(html, 'html.parser')
+                if _soup.find('h1') is None:
+                    _title = meta.get('title') or ''
+                    if _title:
+                        _h = r1.BeautifulSoup(f'<h1>{r1.html_escape_title(_title)}</h1>', 'html.parser')
+                        html = str(_h) + html
+                if _soup.select_one('.footnote') is not None and not any(r1.clean_text(h.get_text(' ',strip=True))=='Footnotes' for h in _soup.find_all('h2')):
+                    html = html + '<h2 id="footnotes">Footnotes</h2>'
+                h = r1.BeautifulSoup(html, 'html.parser').find(['h1','h2'])
+                title = meta.get('title') or (r1.clean_text(h.get_text(' ', strip=True)) if h else Path(rel).stem)
+                label = meta.get('sidebar_label') or title
+                ptag = r1.BeautifulSoup(html, 'html.parser').find('p')
+                desc = r1.clean_text(ptag.get_text(' ', strip=True))[:240] if ptag else ''
+                name = route[len(BASE)+1:]
+                rec = {'name': name, 'url': route, 'title': title, 'label': label, 'description': desc, 'toc': toc,
+                       'canonical': 'https://disneystreaming.github.io' + route, 'source': rel, 'body': html}
+                write_json_if_changed(rf, rec, compact=True)
+                existing = {'title': title, 'label': label}
         all_docs.append((rel, route, existing))
     # Copy images referenced by rendered docs.
-    for dest_rel, src in conv.image_copies.items():
+    for dest_rel, src in merged_images.items():
         write_bytes_if_changed(PUBLIC/dest_rel, Path(src).read_bytes())
     def build_dir(dirpath: Path):
         entries = []

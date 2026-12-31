@@ -9,5 +9,37 @@
     "incremental-mode": "hybrid",
     "minify-exts": [],
     "optional-content": true
+  },
+  "tasks": {
+    "publish": {
+      "command": "/data/venvs/usd/bin/python scripts/publish.py --source-dir source/raw --compiled-dir source/mdoc --nift /root/nift425/nift",
+      "inputs": [
+        "scripts/*.py",
+        "source/**",
+        "templates/**",
+        "upstream/**",
+        "verification/task-cache-schema.json"
+      ],
+      "outputs": [
+        "public/**",
+        "generated/**",
+        "data/sidebar.json"
+      ],
+      "cache": true,
+      "envInputs": [
+        "SMITHY_RENDER_JOBS"
+      ],
+      "toolchain": [
+        "/data/venvs/usd/bin/python --version"
+      ],
+      "resources": {
+        "cpu": 4,
+        "memoryMb": 2048
+      },
+      "description": "Smithy4s publication from authored Markdown and validated compiled mdoc cache.",
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
   }
 }
