@@ -1,0 +1,63 @@
+{
+  "first_run": {
+    "rc": 0,
+    "status": "executed",
+    "wall_ms": 2189.7,
+    "artifacts": 0
+  },
+  "unchanged": {
+    "rc": 0,
+    "status": "up-to-date",
+    "wall_ms": 18.9,
+    "output_equal": true
+  },
+  "deleted_output_restore": {
+    "rc": 0,
+    "status": "cache-hit",
+    "wall_ms": 55.3,
+    "restored": true,
+    "output_equal": true,
+    "artifacts_restored": 156
+  },
+  "cache_restore_after_state_loss": {
+    "rc": 0,
+    "status": "cache-hit",
+    "wall_ms": 48.5,
+    "output_equal": true,
+    "artifacts_restored": 156
+  },
+  "local_input_change_revert": {
+    "changed_status": "executed",
+    "changed_ms": 674.5,
+    "revert_status": "cache-hit",
+    "revert_ms": 55.8,
+    "output_equal_after_revert": true,
+    "preserved_mtime": true
+  },
+  "cache_corruption": {
+    "verify_rc": 1,
+    "verify_problem": true,
+    "restore_rc": 0,
+    "status": "executed",
+    "reasons": [
+      {
+        "type": "first-run"
+      },
+      {
+        "type": "cache-corrupt",
+        "message": "cached artifact failed integrity verification (public/smithy4s/docs/02.1-serialisation/urlform/index.html)"
+      }
+    ],
+    "recovered_output_equal": true,
+    "verify_sample": "{'ok': False, 'checked_entries': 2, 'checked_objects': 312, 'problems': ['3c93a2ae9b4edeb5fccaa73f077b244afb08cdf236f60994af721707650f325a: cached artifact failed integrity verification: 04ee00adc77b6751305d1c85adb2277be15eca2f95b8baaa277a2d0ec8d7f007', '647f73c026f960badc2b10577245a52d482f0a18d649300bdf4c55cf72b66961: cached artifact failed integrity verification: 04ee00adc77b6751305d1c85adb2277be15eca2f95b8baaa277a2d0ec8d7f007']}"
+  },
+  "shared_relocated_worktree": {
+    "first_rc": 0,
+    "first_status": "executed",
+    "second_rc": 0,
+    "second_status": "cache-hit",
+    "second_ms": 48.9,
+    "artifact_restored": 156,
+    "output_equal": true
+  }
+}

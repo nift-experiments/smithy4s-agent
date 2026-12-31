@@ -1,0 +1,40 @@
+{
+  "tests": {
+    "doc_edit_roundtrip": {
+      "changed": true,
+      "byte_identical_after_restore": true
+    },
+    "template_edit_roundtrip": {
+      "changed": true,
+      "byte_identical_after_restore": true
+    },
+    "interrupted_output_resume": {
+      "rebuilt_byte_identical": true
+    },
+    "add_delete_document": {
+      "added": true,
+      "deleted_cleanly": true,
+      "stale_output_detected_by_snapshot": true
+    },
+    "repeated_no_change": {
+      "zero_rebuild": true
+    },
+    "search_consistency": {
+      "clean_ok": true,
+      "stale_entry_detected": true
+    },
+    "stale_compiled_example_control": {
+      "rejected_without_mdoc_refresh": true
+    },
+    "preserved_mtime_edit": {
+      "changed": true,
+      "restored": true
+    },
+    "clean_build_byte_equivalence": {
+      "equal": true,
+      "files": 73
+    }
+  },
+  "baseline_files": 73,
+  "seconds": 8.69
+}
